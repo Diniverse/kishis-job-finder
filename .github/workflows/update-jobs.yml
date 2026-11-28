@@ -1,10 +1,11 @@
 name: Update jobs
 
 # Runs on GitHub's servers, so the site keeps updating without Claude.
-# Times are UTC (GitHub has no time zones): 07:20 and 16:20, i.e. the same in UK winter time.
+# Times are UTC (GitHub has no time zones). It runs every 4 hours (03:20, 07:20, 11:20, 15:20,
+# 19:20, 23:20) because GitHub sometimes delays or skips scheduled runs; extra slots make a missed one harmless.
 on:
   schedule:
-    - cron: "20 7,16 * * *"
+    - cron: "20 3,7,11,15,19,23 * * *"
   workflow_dispatch: {}
 
 permissions:
