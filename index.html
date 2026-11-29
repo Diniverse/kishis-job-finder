@@ -307,10 +307,19 @@ textarea.doc{min-height:340px;font-size:.9rem}
       box.classList.add("show");
       return;
     }
+    const ua=navigator.userAgent;
+    const macSafari=/Macintosh/.test(ua)&&/Safari\//.test(ua)&&!/Chrome|Chromium|CriOS|Edg|Firefox|OPR/.test(ua);
+    if(macSafari){
+      text.innerHTML="<b>Get the app on your Mac:</b> in Safari choose <b>File → Add to Dock</b>.";
+      box.classList.add("show");
+      return;
+    }
+    const desktop=!/Android|Mobi/i.test(ua);
     let deferred=null;
     window.addEventListener("beforeinstallprompt",e=>{
       e.preventDefault(); deferred=e;
-      text.innerHTML="<b>Get the app</b> on your home screen. It opens full screen and works offline.";
+      text.innerHTML=desktop?"<b>Get the app</b> on this computer. It opens in its own window and works offline."
+                            :"<b>Get the app</b> on your home screen. It opens full screen and works offline.";
       go.hidden=false; box.classList.add("show");
     });
     go.addEventListener("click",async()=>{ if(!deferred) return; deferred.prompt(); try{ await deferred.userChoice; }catch(e){} deferred=null; hide(); });
