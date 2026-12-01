@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:50:56Z",
+ "updatedAt": "2026-12-01T05:49:53Z",
  "jobs": [
   {
    "id": "hull-university-teaching-hospi-ward-clerk-cottingham-hu16-c9356-26-00041",
@@ -178,22 +178,6 @@
    "why": "HIGHER LEVEL TEACHING ASSISTANT NEASDEN PRIMARY SCHOOL Grade & Scale point: 8, SCP 25-28 Salary: £37,562 - £40,444 FTE, £18,558 - £19,982 Actual, £19.47 - £20.97/hr Hours of work: 21 hours per week, 3 days a week 8.15am - 3.45pm Contract: Fixed Term until 31…"
   },
   {
-   "id": "howden-school-learning-support-assistant-goole-ff1f9efb2e6f",
-   "title": "Learning Support Assistant",
-   "employer": "Howden School",
-   "location": "Goole, DN14 7AL",
-   "pay": "£19,142.00 Annually (Actual)",
-   "hours": "Part time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-11-30",
-   "posted": "2026-09-23",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/learning-support-assistant-5021c344-3731-4e6a-a450-ff1f9efb2e6f",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "Howden School is seeking to appoint a Learning Support Assistant to join our highly skilled and experienced Learning Support Team (LST). Howden School is part of The Consortium Academy Trust."
-  },
-  {
    "id": "humber-teaching-nhs-foundation-peer-support-worker-hull-7f3112f9",
    "title": "Peer support worker",
    "employer": "Humber Teaching NHS Foundation Trust",
@@ -240,22 +224,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:28:00Z",
    "why": "Permanent tutor/teaching assistant at an alternative provision academy giving teaching, learning and pastoral support to individuals and small groups, 37 hours a week term time."
-  },
-  {
-   "id": "alderman-cogans-primary-teaching-assistant-level-2-eyfs-hull-hu9",
-   "title": "Teaching Assistant (Level 2, EYFS)",
-   "employer": "Alderman Cogan's Church of England Primary Academy (Ebor Academy Trust)",
-   "location": "Hull, HU9 3HJ",
-   "pay": "£26,427 - £27,274 FTE (actual £3,708 - £3,827)",
-   "hours": "6 hours a week, Mon & Tue 8:30-11:30am, term time, fixed term to 23 Jul 2027",
-   "category": "Schools & SEN",
-   "closes": "2026-11-30",
-   "posted": "2026-11-19",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-2f98d4fc-873d-4b72-943c-10d6e60dfef8",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-27T07:15:00Z",
-   "why": "Six-hour-a-week Level 2 teaching assistant in an Early Years class at a Hull primary academy, Monday and Tuesday mornings, term time only."
   },
   {
    "id": "marvell-college-achievement-mentor-hull-hu9",
@@ -400,22 +368,6 @@
    "fit": "strong",
    "addedAt": "2026-11-24T13:50:00Z",
    "why": "Band 3 senior healthcare support worker at Hull Royal Infirmary; ward and duties in the attached job description, and the advert may close early if there is high interest."
-  },
-  {
-   "id": "dorchester-primary-achievement-support-assistant-sen-unit-hull-hu7",
-   "title": "Achievement Support Assistant (SEN Unit)",
-   "employer": "Dorchester Primary School",
-   "location": "Hull, HU7 6AH",
-   "pay": "£26,427 - £27,274 FTE (actual £19,429 - £20,052)",
-   "hours": "32.5 hrs/week, Mon-Fri 8:30-3:30, fixed term for this academic year, start 4 Jan 2027",
-   "category": "Schools & SEN",
-   "closes": "2026-11-30",
-   "posted": "2026-11-17",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-working-in-the-sen-unit",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-24T13:50:00Z",
-   "why": "Fixed-term teaching assistant in a primary school SEND unit supporting pupils with additional and complex needs, especially communication and interaction difficulties."
   },
   {
    "id": "chcp-quality-improvement-compliance-administrator-hull-hu3-6b000535",
@@ -1058,22 +1010,6 @@
    "why": "Band 2 admin assistant for Hull's community mental health team: answering calls, letters and emails, reception cover, Lorenzo record updates and diary management; needs keyboard skills (RSA/OCR or equivalent), NVQ2 or equivalent and the ability to travel between sites."
   },
   {
-   "id": "humber-assistant-research-practitioner-willerby-c26a8493",
-   "title": "Assistant Research Practitioner",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Willerby (travel between Trust sites)",
-   "pay": "Band 4, £28,392 - £31,157 a year",
-   "hours": "37.5 hours a week, 1 year fixed term",
-   "category": "Health Data & Digital",
-   "closes": "2026-11-30",
-   "posted": "2026-11-16",
-   "url": "https://www.jobclerk.com/job/assistant-research-practitioner/c26a8493-0036-44bf-887c-08b748482729",
-   "source": "Job Clerk",
-   "fit": "stretch",
-   "addedAt": "2026-11-18T13:48:57Z",
-   "why": "Band 4 fixed-term role supporting clinical research studies: recruiting and following up participants, supporting consent, collecting data and following Good Clinical Practice; needs NVQ Level 3 or equivalent knowledge and relevant experience, degree desirable."
-  },
-  {
    "id": "humber-healthcare-assistant-learning-disability-ist-hull-ca44c11f",
    "title": "Healthcare Assistant (Learning Disability Intensive Support Team)",
    "employer": "Humber Teaching NHS Foundation Trust",
@@ -1104,38 +1040,6 @@
    "fit": "strong",
    "addedAt": "2026-11-18T13:48:57Z",
    "why": "Band 3 healthcare support worker on two medium secure wards (personality disorder and learning disability) at the Humber Centre, using a trauma-informed approach; NVQ Level 3 and the Care Certificate, or willingness to work towards them, plus a DBS check."
-  },
-  {
-   "id": "cottingham-high-school-attendance-officer-cottingham",
-   "title": "Attendance Officer (maternity cover)",
-   "employer": "Cottingham High School (The Consortium Academy Trust)",
-   "location": "Cottingham HU16 5PX",
-   "pay": "£20,611 per year (actual)",
-   "hours": "30 hours per week over 5 days, term time plus 5 days, fixed term from Jan 2027",
-   "category": "Admin & Clerical",
-   "closes": "2026-11-30",
-   "posted": "2026-11-10",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/attendance-officer-cottingham-high-school",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-18T06:51:00Z",
-   "why": "Maternity-cover attendance officer at a secondary school, keeping attendance records, working with families and producing attendance data; GCSE English and maths and good ICT skills required."
-  },
-  {
-   "id": "creative-support-relief-waking-night-extra-care-support-worker-hull-88498",
-   "title": "Relief Waking Night Extra Care Support Worker",
-   "employer": "Creative Support",
-   "location": "Kingston upon Hull (extra care scheme)",
-   "pay": "From £13.45 an hour",
-   "hours": "Part time relief, waking nights 10pm-8am, permanent",
-   "category": "Care & Support",
-   "closes": "2026-11-30",
-   "posted": "2026-11-16",
-   "url": "https://www.jobs.service.gov.uk/jobs/6afae1b4efb020ed98d3cce5",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-18T06:51:00Z",
-   "why": "Relief waking-night support worker in an extra care scheme, giving personal care, answering emergency and planned calls, checking CCTV and handing over; 12 months' care experience required."
   },
   {
    "id": "eryc-dp-direct-payment-worker-beeford-eryc009893",
@@ -1232,38 +1136,6 @@
    "fit": "good",
    "addedAt": "2026-11-17T13:47:46Z",
    "why": "Temporary agency SEN teaching assistant role in Hull schools giving one-to-one and small-group support to pupils with additional needs; needs an enhanced DBS (Update Service) and safeguarding knowledge."
-  },
-  {
-   "id": "humber-ot-activity-worker-inspire-camhs-hull-da7dd37c",
-   "title": "OT Activity Worker (Band 3) – Inspire CAMHS",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Inspire CAMHS (inpatient and family day service), Hull",
-   "pay": "£25,760 - £27,476 a year",
-   "hours": "37.5 hours a week, permanent, includes weekends and evenings",
-   "category": "Care & Support",
-   "closes": "2026-11-30",
-   "posted": "2026-11-16",
-   "url": "https://www.jobclerk.com/job/ot-activity-worker/da7dd37c-891c-413e-b2c8-89772a76b08d",
-   "source": "Job Clerk",
-   "fit": "good",
-   "addedAt": "2026-11-17T13:47:46Z",
-   "why": "Band 3 NHS role supporting therapeutic, creative and daily-living activities for young people in an inpatient and day CAMHS service, working weekends and evenings; needs a mental health or care qualification (or equivalent activity experience) and a DBS check."
-  },
-  {
-   "id": "humber-senior-administrator-banking-humber-centre-f35f56a3",
-   "title": "Senior Administrator (Banking) – Band 3",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Humber Centre, Hull",
-   "pay": "£25,760 - £27,476 a year pro rata",
-   "hours": "22.5 hours a week, Monday to Wednesday 08:00-17:00, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-11-30",
-   "posted": "2026-11-16",
-   "url": "https://www.jobclerk.com/job/senior-administrator-banking/f35f56a3-aa94-467f-9781-0c0174c81419",
-   "source": "Job Clerk",
-   "fit": "stretch",
-   "addedAt": "2026-11-17T13:47:46Z",
-   "why": "Part-time Band 3 administrator managing patient monies, petty cash and patient shop stock in forensic inpatient services; needs finance-system knowledge, Excel, advanced keyboard skills and GCSE English and Maths."
   },
   {
    "id": "care-uk-senior-care-assistant-primrose-house-brough-96009129188",
@@ -2432,22 +2304,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care and community activities for a non-verbal 16-year-old with autism and severe LD who can challenge; own car, clean licence, aged 25+, SEN experience, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-driffield-eryc009220",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Driffield",
-   "pay": "£15/hr",
-   "hours": "4 hrs/week term time, 8 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-11-30",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009220",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Activities, supervision and personal care for a non-verbal 6-year-old autistic boy; additional-needs experience required, must transport self, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-direct-payment-worker-withernsea-eryc009699",
