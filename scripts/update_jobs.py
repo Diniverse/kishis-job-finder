@@ -139,7 +139,11 @@ def summarise(text, title, employer, location):
     text = re.sub(r"\s+", " ", text or "").strip()
     if not text or re.match(r"(for further|please (see|refer)|see attached|for more information)", text, re.I):
         return f"{title} with {employer} in {location}; see the advert for duties and requirements."
-    sents = re.split(r"(?<=[.!?])\s+", text)
+    sents = [x for x in re.split(r"(?<=[.!?])\s+", text)
+             if not re.search(r"ukvi|sponsorship|skilled worker|certificate of sponsorship|right to work in the uk|"
+                              r"close (the )?advert early|recruitment agenc", x, re.I)]
+    if not sents:
+        return f"{title} with {employer} in {location}; see the advert for duties and requirements."
     out = ""
     for s in sents:
         if len(out) + len(s) > 260:
