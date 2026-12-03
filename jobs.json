@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-02T13:44:18Z",
+ "updatedAt": "2026-12-03T06:44:03Z",
  "jobs": [
+  {
+   "id": "yorkshire-health-partners-ltd-administrative-assistant-south-cave-hu15-b0464-26-0021",
+   "title": "Administrative Assistant",
+   "employer": "Yorkshire Health Partners Ltd",
+   "location": "South Cave HU15 2HG",
+   "pay": "£12.82 an hour",
+   "hours": "Full time, Permanent",
+   "category": "Admin & Clerical",
+   "closes": "2026-12-16",
+   "posted": "2026-12-02",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/B0464-26-0021",
+   "source": "NHS Jobs",
+   "fit": "strong",
+   "addedAt": "2026-12-03T06:44:03Z",
+   "why": "Full-time administrative assistant for a primary care provider handling clinical data entry, appointments, referrals, rotas, diaries and meeting support."
+  },
+  {
+   "id": "chiltern-primary-school-teaching-assistant-level-2-hull",
+   "title": "Teaching Assistant Level 2",
+   "employer": "Chiltern Primary School",
+   "location": "Hull, HU3 3PL",
+   "pay": "£19,736.00 - £20,368.00 Annually (Actual)",
+   "hours": "Part time Fixed term",
+   "category": "Schools & SEN",
+   "closes": "2026-12-13",
+   "posted": "2026-11-11",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-level-2-76d147fc-4c9a-4cc0-9ce9-24f5ae5636d9",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-03T06:44:03Z",
+   "why": "Fixed-term Level 2 teaching assistant at a Hull primary school, 32.5 hours a week term time."
+  },
   {
    "id": "city-health-care-partnership-c-dental-receptionist-hull-hu6-9bx-e9810-26-00018",
    "title": "Dental Receptionist",
@@ -434,22 +466,6 @@
    "why": "Band 2 administrator in the paediatric secretaries department at the Women & Children's Hospital, handling phones, clinic lists and patient contact; no previous NHS experience needed."
   },
   {
-   "id": "nhs-administrative-assistant-hull-hu2-9ay-6b0814d6",
-   "title": "Administrative Assistant",
-   "employer": "NHS employer in Hull (advertised via NHS Jobs)",
-   "location": "Hull, HU2 9AY",
-   "pay": "From £25,272 a year",
-   "hours": "Full-time, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-02",
-   "posted": "2026-11-26",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b0814d63940099fbb593f39",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-26T13:52:00Z",
-   "why": "Band 2 full-time administrative assistant for an NHS employer in Hull city centre; full duties in the attached job description."
-  },
-  {
    "id": "humber-associate-practitioner-neurodiversity-mental-health-hull-94afe3bc",
    "title": "Associate Practitioner (Band 4)",
    "employer": "Humber Teaching NHS Foundation Trust",
@@ -850,22 +866,6 @@
    "why": "Flexible bank support worker role in a 24-hour residential home for adults with mental health conditions in Bridlington, covering daily living support, activities, medication (training provided) and record keeping; care experience desirable but not essential."
   },
   {
-   "id": "holderness-academy-exams-officer-hedon-hu12",
-   "title": "Exams Officer",
-   "employer": "Holderness Academy (The Consortium Academy Trust)",
-   "location": "Hull HU12 8UZ (Holderness Academy)",
-   "pay": "£23,113–£23,870 a year actual (FTE £29,071–£30,023, Band 5 school scale)",
-   "hours": "32 hours per week, Mon–Fri, term time plus 15 days, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-02",
-   "posted": "2026-11-19",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/exams-officer-holderness-academy",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-20T13:52:36Z",
-   "why": "Permanent part-time exams officer at a secondary academy near Hedon, planning and administering exams and invigilation; needs GCSE grade 5 English and Maths or equivalent, strong IT and organisation."
-  },
-  {
    "id": "beverley-st-nicholas-primary-teaching-assistant-level-2-beverley-eryc009964",
    "title": "Teaching Assistant Level 2 (2 posts, Year 6 EHCP)",
    "employer": "Beverley St Nicholas Primary School (Edukos Trust)",
@@ -1090,22 +1090,6 @@
    "why": "Part-time personal assistant supporting a 12-year-old autistic boy around Hedon to join football and youth clubs and build social skills; must be able to transport themselves; enhanced DBS required."
   },
   {
-   "id": "humber-senior-administration-assistant-goole-hub-5fd963a9",
-   "title": "Senior Administration Assistant (Prevention, Wellbeing & Recovery)",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Goole hub (travel between sites)",
-   "pay": "£25,760 to £27,476 a year (Band 3), pro rata",
-   "hours": "18.75 hours a week, part time; 4-month secondment or fixed term to 31 March 2027",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-02",
-   "posted": "2026-11-18",
-   "url": "https://www.jobclerk.com/job/senior-administration-assistant/5fd963a9-5cff-4502-a94d-5b002cd76e4e",
-   "source": "Job Clerk",
-   "fit": "good",
-   "addedAt": "2026-11-19T06:50:04Z",
-   "why": "Band 3 part-time admin post supporting a mental health prevention and recovery team based at Goole: letters, reports, minutes, phones, reception cover and file management; needs Office 365 skills, typing qualification and transport between sites."
-  },
-  {
    "id": "barchester-senior-care-assistant-beverley-1566080314",
    "title": "Senior Care Assistant - Care Home",
    "employer": "Barchester Healthcare Ltd",
@@ -1136,54 +1120,6 @@
    "fit": "strong",
    "addedAt": "2026-11-18T13:48:57Z",
    "why": "Bank care assistant at a Bupa care home in east Hull providing personal, social and emotional care to residents and supporting nurses and senior carers; paid induction, free meal and DBS provided."
-  },
-  {
-   "id": "humber-administrative-assistant-hull-cmht-32c01a2b",
-   "title": "Administrative Assistant (Hull Community Mental Health Team)",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Hull East CMHT, with occasional work at Hull West",
-   "pay": "Band 2, £25,272 a year pro rata",
-   "hours": "Full time, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-02",
-   "posted": "2026-11-18",
-   "url": "https://www.jobclerk.com/job/administrative-assistant/32c01a2b-f56e-4283-81e5-9f626014bcac",
-   "source": "Job Clerk",
-   "fit": "strong",
-   "addedAt": "2026-11-18T13:48:57Z",
-   "why": "Band 2 admin assistant for Hull's community mental health team: answering calls, letters and emails, reception cover, Lorenzo record updates and diary management; needs keyboard skills (RSA/OCR or equivalent), NVQ2 or equivalent and the ability to travel between sites."
-  },
-  {
-   "id": "humber-healthcare-assistant-learning-disability-ist-hull-ca44c11f",
-   "title": "Healthcare Assistant (Learning Disability Intensive Support Team)",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Hull (community, plus the Learning Disability Inpatient Unit)",
-   "pay": "Band 3, £25,760 - £27,476 pro rata",
-   "hours": "37.5 hours a week, long days 08:00-20:15, permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-02",
-   "posted": "2026-11-18",
-   "url": "https://www.jobclerk.com/job/healthcare-assistant/ca44c11f-75e6-4d3e-816d-42a9e1b515c5",
-   "source": "Job Clerk",
-   "fit": "stretch",
-   "addedAt": "2026-11-18T13:48:57Z",
-   "why": "Band 3 healthcare assistant in a community learning disability intensive support team, also covering the inpatient unit; carries out risk assessments and care-planned support; essential Level 3 healthcare qualification."
-  },
-  {
-   "id": "humber-healthcare-support-worker-swale-ullswater-wards-humber-centre-16a9ea92",
-   "title": "Healthcare Support Worker - Swale Ward and Ullswater",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Humber Centre secure services, Willerby, Hull",
-   "pay": "Band 3, £25,760 - £27,476 a year",
-   "hours": "37.5 hours a week, full time, permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-02",
-   "posted": "2026-11-18",
-   "url": "https://www.jobclerk.com/job/healthcare-support-worker-swale-ward-and-ullswater/16a9ea92-7108-4050-ac0e-94aabb36122e",
-   "source": "Job Clerk",
-   "fit": "strong",
-   "addedAt": "2026-11-18T13:48:57Z",
-   "why": "Band 3 healthcare support worker on two medium secure wards (personality disorder and learning disability) at the Humber Centre, using a trauma-informed approach; NVQ Level 3 and the Care Certificate, or willingness to work towards them, plus a DBS check."
   },
   {
    "id": "eryc-dp-direct-payment-worker-beeford-eryc009893",
@@ -1232,22 +1168,6 @@
    "fit": "stretch",
    "addedAt": "2026-11-18T06:51:00Z",
    "why": "Small-hours support worker taking an autistic person to community activities and giving emotional support; own car required, autism experience preferred."
-  },
-  {
-   "id": "north-ferriby-primary-level-2-teaching-assistant-north-ferriby-eryc009921",
-   "title": "Level 2 Teaching Assistant (EYFS/KS1)",
-   "employer": "North Ferriby C of E Primary School (East Riding of Yorkshire Council)",
-   "location": "Church Road, North Ferriby HU14 3BZ",
-   "pay": "£19,190 - £19,500 per year (Grade 4A, term-time pro rata)",
-   "hours": "30 hours per week, Mon-Fri, fixed term",
-   "category": "Schools & SEN",
-   "closes": "2026-12-02",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009921",
-   "source": "East Riding Council Jobs",
-   "fit": "good",
-   "addedAt": "2026-11-18T06:51:00Z",
-   "why": "Level 2 teaching assistant supporting learning and interventions in EYFS and Key Stage 1 at a village primary school; application form only, enhanced DBS required."
   },
   {
    "id": "gsl-education-semh-teaching-assistant-hull-118826",
@@ -2194,22 +2114,6 @@
    "why": "2:1 community support with wheelchair help when overwhelmed; car drivers preferred, DBS paid."
   },
   {
-   "id": "compass-community-bank-support-worker-cottingham-hu16",
-   "title": "Bank Support Worker (children's home)",
-   "employer": "Compass Community",
-   "location": "Cottingham HU16",
-   "pay": "£13.45-£13.75/hr + £60 per sleep-in",
-   "hours": "Bank, flexible",
-   "category": "Care & Support",
-   "closes": "2026-12-02",
-   "posted": "2026-11-03",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ae95c6e9b30c7c6809363aa",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Support children and young people in a children's home with daily care, activities and education; must be 22+ with a manual driving licence and enhanced DBS, experience not essential."
-  },
-  {
    "id": "cs-uk-recruitment-ltd-senior-support-worker-hull-hu9-5he-7494",
    "title": "Senior Support Worker (children's residential home)",
    "employer": "CS UK Recruitment Ltd",
@@ -2336,22 +2240,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care, PEG feeding support, hoisting and outings for a 12-year-old disabled girl; female only, driving licence helpful (adapted vehicle), enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-beverley-eryc009823",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Beverley",
-   "pay": "£14/hr",
-   "hours": "6 hrs/week Mon-Fri 8-11am",
-   "category": "Care & Support",
-   "closes": "2026-12-02",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009823",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Medication administration, personal care, meals and community activities for a 37-year-old autistic woman with mobility needs; female only (GOR), support-needs experience, enhanced DBS."
   },
   {
    "id": "eryc-dp-direct-payment-worker-bridlington-eryc009457",
@@ -2656,22 +2544,6 @@
    "fit": "strong",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Support 24 adults with mental health needs (some with learning disability/autism or forensic history) at Riverbank residential service; care experience desirable, training provided."
-  },
-  {
-   "id": "search-consultancy-ltd-support-worker-beverley-hu17-8ap",
-   "title": "Support Worker (agency)",
-   "employer": "Search Consultancy Ltd",
-   "location": "Beverley HU17 8AP",
-   "pay": "£12.71-£14/hr, weekly pay",
-   "hours": "Ad hoc, fully flexible shifts",
-   "category": "Care & Support",
-   "closes": "2026-12-02",
-   "posted": "2026-11-02",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ae8e0279b30c7c680856056",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Agency shifts supporting adults with mental illness and learning disabilities in private healthcare settings; needs 6 months' recent UK healthcare experience, enhanced DBS and two references."
   },
   {
    "id": "wellburn-care-homes-night-senior-care-assistant-driffield-yo25-6nu",
