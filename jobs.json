@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-03T09:05:36Z",
+ "updatedAt": "2026-12-03T13:44:35Z",
  "jobs": [
+  {
+   "id": "st-vincent-s-voluntary-catholi-achievement-support-assistant-hull-a8bdef8728e8",
+   "title": "Achievement Support Assistant",
+   "employer": "St Vincent's Voluntary Catholic Academy",
+   "location": "Hull, HU5 2QR",
+   "pay": "10462 actual annual",
+   "hours": "Part time Fixed term",
+   "category": "Schools & SEN",
+   "closes": "2026-12-11",
+   "posted": "2026-12-03",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-a291a1de-2750-499b-a534-a8bdef8728e8",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-03T13:44:35Z",
+   "why": "Part-time fixed-term Level 2 teaching assistant at a Hull Catholic primary academy."
+  },
+  {
+   "id": "tweendykes-school-specialist-teaching-assistant-hull-033e53a9306f",
+   "title": "Specialist Teaching Assistant",
+   "employer": "Tweendykes School",
+   "location": "Hull, HU7 4PW",
+   "pay": "£26,428 - £27,274 FTE, £19,985 - £20,625 Actual",
+   "hours": "Part time, full time Permanent",
+   "category": "Schools & SEN",
+   "closes": "2026-12-13",
+   "posted": "2026-12-03",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/specialist-teaching-assistant-7db71e08-9f43-4ea3-943e-033e53a9306f",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-03T13:44:35Z",
+   "why": "Permanent specialist teaching and learning support assistant at a special school for pupils aged 3-19 with severe learning difficulties, 32.5 hours a week term time."
+  },
   {
    "id": "yorkshire-health-partners-ltd-administrative-assistant-south-cave-hu15-b0464-26-0021",
    "title": "Administrative Assistant",
