@@ -41,7 +41,7 @@ CATEGORIES = [
                              r"therap(y|ies) (assistant|helper)|imaging assistant|associate practitioner|assistant practitioner"),
     ("Pharmacy", r"pharmacy|dispenser|medicines (counter|optimisation)"),
     ("Lab & Phlebotomy", r"phlebotom|laboratory|lab assistant|pathology|specimen|sample collect"),
-    ("Schools & SEN", r"teaching assistant|\bta\b|learning support|achievement support|\bsen\b|\bsend\b|\bhlta\b|"
+    ("Schools & SEN", r"teaching assistant|teaching/care assistant|\bta\b|learning support|achievement support|\bsen\b|\bsend\b|\bhlta\b|"
                       r"learning assistant|1:1|one[- ]to[- ]one|achievement mentor|sen support|behaviour support"),
     ("Health Data & Digital", r"clinical cod|coding|data (administrator|assistant|officer)|digital (support|apprentic)|retinal screen"),
     ("Admin & Clerical", r"administrat|\badmin\b|ward clerk|receptionist|care navigator|medical secretar|patient services|"
@@ -86,6 +86,8 @@ def fit_for(cat, title, employer, pay):
         return "strong"
     if cat == "Pharmacy":
         return "strong" if re.search(r"nhs|hospital|trust", employer, re.I) else "good"
+    if cat == "Admin & Clerical" and re.search(r"school|academy|college", employer, re.I):
+        return "good"
     if cat == "Admin & Clerical":
         return "good" if (yearly and yearly >= 25700) or "senior" in t else "strong"
     return "good"
