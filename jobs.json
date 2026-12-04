@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-04T06:43:43Z",
+ "updatedAt": "2026-12-04T07:19:50Z",
  "jobs": [
+  {
+   "id": "the-education-alliance-school-administrator-north-ferriby-65a8fbfe965a",
+   "title": "School Administrator",
+   "employer": "The Education Alliance",
+   "location": "North Ferriby, HU14 3HS and 1 other location",
+   "pay": "",
+   "hours": "Part time Fixed term - from 15 February to 23 July 2027",
+   "category": "Admin & Clerical",
+   "closes": "2026-12-07",
+   "posted": "2026-12-01",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/school-administrator-dd92f843-6cd0-4517-84b5-65a8fbfe965a",
+   "source": "Teaching Vacancies",
+   "fit": "strong",
+   "addedAt": "2026-12-04T07:19:50Z",
+   "why": "School Administrator with The Education Alliance in North Ferriby, HU14 3HS and 1 other location; see the advert for duties and requirements."
+  },
   {
    "id": "st-vincent-s-voluntary-catholi-achievement-support-assistant-hull-a8bdef8728e8",
    "title": "Achievement Support Assistant",
