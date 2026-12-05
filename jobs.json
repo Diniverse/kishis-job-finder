@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-05T13:44:12Z",
+ "updatedAt": "2026-12-05T22:19:55Z",
  "jobs": [
+  {
+   "id": "nhs-employer-advertised-via-nh-dental-receptionist-bridlington-6b14725f",
+   "title": "Dental Receptionist",
+   "employer": "NHS employer (advertised via NHS Jobs)",
+   "location": "Bridlington, YO16 4QP",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full-time Permanent",
+   "category": "Admin & Clerical",
+   "closes": "2026-12-16",
+   "posted": "2026-12-05",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b14725fbd563bc116c943eb",
+   "source": "GOV.UK Find a Job",
+   "fit": "good",
+   "addedAt": "2026-12-05T22:19:55Z",
+   "why": "Dental Receptionist with NHS employer (advertised via NHS Jobs) in Bridlington, YO16 4QP; see the advert for duties and requirements."
+  },
   {
    "id": "city-health-care-partnership-c-senior-health-social-care-assistant-city-hull-6b131035",
    "title": "Senior Health & Social Care Assistant",
