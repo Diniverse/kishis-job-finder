@@ -1,0 +1,9 @@
+# Adverts the automatic updater should never add (duplicates of jobs already listed from another site).
+https://www.jobs.service.gov.uk/jobs/6b06c6664560216823a0b50b
+https://www.jobs.service.gov.uk/jobs/6b06bd45dbc8ab84eb7e6ee1
+https://www.jobs.service.gov.uk/jobs/6afec717bce65bde923a33aa
+https://www.jobs.service.gov.uk/jobs/6af5acd657f727c85b5b98ac
+https://www.jobs.service.gov.uk/jobs/6b06bd38dbc8ab84eb7e6d82
+https://www.jobs.service.gov.uk/jobs/6b0578dddbc8ab84eb591bff
+https://www.jobs.service.gov.uk/jobs/6ad74773b0af0cb429b78790
+https://www.jobs.service.gov.uk/jobs/6b046005dbc8ab84eb373854

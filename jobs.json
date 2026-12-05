@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-05T01:51:04Z",
+ "updatedAt": "2026-12-05T06:43:44Z",
  "jobs": [
   {
    "id": "city-health-care-partnership-c-senior-health-social-care-assistant-city-hull-6b131035",
-   "title": "Senior Health & Social Care Assistant | City Health Care Partnership CIC",
+   "title": "Senior Health & Social Care Assistant",
    "employer": "City Health Care Partnership CIC",
    "location": "Hull, HU6 9BX",
    "pay": "£25,760 - £27,476 pa/pr",
@@ -15,7 +15,7 @@
    "source": "GOV.UK Find a Job",
    "fit": "strong",
    "addedAt": "2026-12-05T01:51:04Z",
-   "why": "Working with patients in their own homes, you’ll provide practical care and support that helps them maintain wellbeing and independence."
+   "why": "Band 3 senior health and social care assistant supporting patients in their own homes with personal care and agreed clinical tasks; Level 2 in adult health and social care or equivalent experience."
   },
   {
    "id": "compass-community-residential-support-worker-cottingham-6afe77df",
@@ -29,14 +29,14 @@
    "posted": "2026-11-19",
    "url": "https://www.jobs.service.gov.uk/jobs/6afe77dfba6abc4abb0e4249",
    "source": "GOV.UK Find a Job",
-   "fit": "strong",
+   "fit": "stretch",
    "addedAt": "2026-12-05T01:51:04Z",
-   "why": "About The Role Are you a Life Changer? Do you want to transform the life of a child? Could you be the steady, significant adult a young person remembers for years to come? At Compass, we put children first through our therapeutic, innovative approach."
+   "why": "Children's residential support worker with 1-2 sleep-ins a week; full UK driving licence required, Level 3 residential childcare diploma funded."
   },
   {
    "id": "hull-and-east-yorkshire-hospit-administrator-hull-university-teaching-h-hull-6b1316c9",
-   "title": "Administrator | Hull University Teaching Hospitals NHS Trust",
-   "employer": "Hull and East Yorkshire Hospitals NHS Trust",
+   "title": "Administrator (Band 2) – Hub 1B Dermatology",
+   "employer": "Hull University Teaching Hospitals NHS Trust",
    "location": "Hull, HU16 5JQ",
    "pay": "£25,272 per annum",
    "hours": "Part-time Permanent",
@@ -47,12 +47,12 @@
    "source": "GOV.UK Find a Job",
    "fit": "strong",
    "addedAt": "2026-12-05T01:51:04Z",
-   "why": "Hub 1B - Band 2 Administrator (Dermatology department) Castle Hill Hospital - Part time (Monday - Friday 08:30 - 13:00) Have you ever thought about working for the NHS?"
+   "why": "Band 2 part-time morning administrator for a hospital dermatology department at Castle Hill Hospital."
   },
   {
    "id": "hull-and-east-yorkshire-hospit-senior-radiopharmacy-assistant-hull-univ-cottingham-6b06b5ff",
-   "title": "Senior Radiopharmacy Assistant | Hull University Teaching Hospitals NHS Trust",
-   "employer": "Hull and East Yorkshire Hospitals NHS Trust",
+   "title": "Senior Radiopharmacy Assistant",
+   "employer": "Hull University Teaching Hospitals NHS Trust",
    "location": "Cottingham, HU16 5JQ",
    "pay": "£25,760 - £27,476 per annum",
    "hours": "Part-time Permanent",
@@ -61,41 +61,9 @@
    "posted": "2026-11-25",
    "url": "https://www.jobs.service.gov.uk/jobs/6b06b5ff45602168239d0c4d",
    "source": "GOV.UK Find a Job",
-   "fit": "strong",
+   "fit": "good",
    "addedAt": "2026-12-05T01:51:04Z",
-   "why": "The role of the Senior Radiopharmacy Assistant is to work within the clean room suites at the Molecular Imaging Research Centre."
-  },
-  {
-   "id": "creative-support-senior-support-worker-kingston-upon-h-6b06c666",
-   "title": "Senior Support Worker",
-   "employer": "Creative Support",
-   "location": "Kingston upon Hull",
-   "pay": "£13.95 to £14.05 an hour",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-25",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b06c6664560216823a0b50b",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-12-05T01:51:04Z",
-   "why": "We are seeking a warm, compassionate and proactive Senior Support Worker to provide person-centred care and support to our services users."
-  },
-  {
-   "id": "cs-uk-recruitment-ltd-senior-support-worker-hu9-5he-6b06bd45",
-   "title": "Senior Support Worker",
-   "employer": "CS UK Recruitment Ltd",
-   "location": "HU9 5HE",
-   "pay": "£28,080 to £37,440 a year",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-25",
-   "posted": "2026-11-25",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b06bd45dbc8ab84eb7e6ee1",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-12-05T01:51:04Z",
-   "why": "An exciting opportunity has arisen for a committed Senior Support Worker to a residential children’s care home in Kingston upon Hull area."
+   "why": "Band 3 senior radiopharmacy assistant working in clean-room suites supporting aseptic preparation and quality-control monitoring."
   },
   {
    "id": "thorpepark-academy-achievement-support-assistant-ta-hull-ca83c1990f29",
@@ -111,87 +79,7 @@
    "source": "Teaching Vacancies",
    "fit": "good",
    "addedAt": "2026-12-04T16:06:16Z",
-   "why": "Achievement Support Assistant (Permanent) 30 hours per week | Term Time Only (38 weeks per year). Grade 4, point 7 to 9."
-  },
-  {
-   "id": "cambridgeshire-care-agency-experienced-healthcare-assistants-suppor-east-riding-of-6afec717",
-   "title": "Experienced Healthcare Assistants & Support Workers Required",
-   "employer": "Cambridgeshire Care Agency",
-   "location": "East Riding of Yorkshire",
-   "pay": "from £13 an hour",
-   "hours": "Full-time Permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-19",
-   "posted": "2026-11-19",
-   "url": "https://www.jobs.service.gov.uk/jobs/6afec717bce65bde923a33aa",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "EXPERIENCED HCA’s & SUPPORT STAFF REQUIRED Full Time & Part Time Positions Available Due to continued expansion, Cambridgeshire Care Agency is looking to recruit experienced Healthcare Assistants and Support Workers to join our friendly and professional team."
-  },
-  {
-   "id": "priory-healthcare-assistant-social-care-market-weighton-6af5acd6",
-   "title": "Healthcare Assistant (Social Care)",
-   "employer": "Priory",
-   "location": "Market Weighton, YO43 3EQ",
-   "pay": "from £27,976 a year",
-   "hours": "Full-time Permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-12",
-   "posted": "2026-11-12",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af5acd657f727c85b5b98ac",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "Priory Hospital Market Weighton has an opportunity for a Healthcare Assistant to join our team."
-  },
-  {
-   "id": "cs-uk-recruitment-ltd-support-worker-hu9-5he-6b06bd38",
-   "title": "Support Worker",
-   "employer": "CS UK Recruitment Ltd",
-   "location": "HU9 5HE",
-   "pay": "£27,144 to £36,192 a year",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-25",
-   "posted": "2026-11-25",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b06bd38dbc8ab84eb7e6d82",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "An exciting opportunity has arisen for a committed Support Worker to a residential children’s care home in the Kingston upon Hull area."
-  },
-  {
-   "id": "nhs-employer-advertised-via-nh-peer-support-worker-hull-6b0578dd",
-   "title": "Peer support worker",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Hull, HU10 6ED",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-08",
-   "posted": "2026-11-24",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b0578dddbc8ab84eb591bff",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "Peer support worker with NHS employer (advertised via NHS Jobs) in Hull, HU10 6ED; see the advert for duties and requirements."
-  },
-  {
-   "id": "ymca-robin-hood-group-children-s-residential-care-worker-goole-6ad74773",
-   "title": "Children's Residential Care Worker",
-   "employer": "YMCA Robin Hood Group",
-   "location": "Goole, DN14 5EH",
-   "pay": "£29,232",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-23",
-   "posted": "2026-10-20",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ad74773b0af0cb429b78790",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "Job Advert YMCA Robin Hood Group is a not-for-profit charity that runs Residential Care Homes for children aged 5-18 years old. We run 5 homes across Nottingham, Newark, Selby and Goole."
+   "why": "Permanent primary school teaching assistant, 30 hours a week term time."
   },
   {
    "id": "city-health-care-partnership-c-senior-administrator-hull-hu9-2lj-e9810-26-00024",

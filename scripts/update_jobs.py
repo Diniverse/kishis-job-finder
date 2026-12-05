@@ -367,6 +367,9 @@ def main():
     jobs = [j for j in data.get("jobs", []) if is_open(j)]
     dropped = len(data.get("jobs", [])) - len(jobs)
     known_urls = {j["url"].split("?")[0] for j in data.get("jobs", [])}
+    skip_file = os.path.join(ROOT, "scripts", "skip_urls.txt")
+    if os.path.exists(skip_file):  # adverts already listed from another site
+        known_urls |= {l.strip() for l in open(skip_file, encoding="utf-8") if l.strip() and not l.startswith("#")}
     known_ids = {j["id"] for j in data.get("jobs", [])}
     known_keys = {norm(j["employer"])[:20] + norm(j["title"])[:30] for j in data.get("jobs", [])}
     known_keys |= {alt_key(j) for j in data.get("jobs", [])} | {alt_key2(j) for j in data.get("jobs", [])}
@@ -400,7 +403,9 @@ def main():
         known_urls.add(url)
         if not d or d.get("skip"):
             continue
+        title = re.sub(r"\s*\|\s*.+$", "", title).strip()  # Find a Job appends " | Employer"
         employer = d.get("employer") or emp or "Employer not named"
+        employer = employer.replace("Hull and East Yorkshire Hospitals NHS Trust", "Hull University Teaching Hospitals NHS Trust")
         if employer == "NHS Jobs":
             employer = emp if emp and emp != "NHS Jobs" else "NHS employer (advertised via NHS Jobs)"
         location = d.get("location") or loc
