@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-05T22:19:55Z",
+ "updatedAt": "2026-12-06T03:58:28Z",
  "jobs": [
+  {
+   "id": "ukcil-autism-care-assistant-for-a-teenage-p-t-goole-6a16a2bd",
+   "title": "Autism Care Assistant for a teenage  P/T@ £13.79/hr in Goole - FTE - £26.9k",
+   "employer": "UKCIL",
+   "location": "Goole, DN14",
+   "pay": "£13.79 to £13.79 an hour",
+   "hours": "Part-time Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-05",
+   "posted": "2026-05-27",
+   "url": "https://www.jobs.service.gov.uk/jobs/6a16a2bda1489754c8dae779",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-06T03:58:28Z",
+   "why": "Autism Care Assistant for a teenage P/T@ £13.79/hr in Goole - FTE - £26.9k Apply at UKCIL.com. Reference: c2b9ab6e I am looking for a friendly, easy-going and reliable person to become a positive role model and buddy to a 17-year-old young man."
+  },
   {
    "id": "nhs-employer-advertised-via-nh-dental-receptionist-bridlington-6b14725f",
    "title": "Dental Receptionist",
@@ -496,22 +512,6 @@
    "fit": "strong",
    "addedAt": "2026-11-28T06:05:47Z",
    "why": "We have an exciting opportunity for an experienced, enthusiastic and highly motivated Care Navigator to join our well-established and friendly practice."
-  },
-  {
-   "id": "leven-beeford-medical-practice-dispenser-p-t-25-hours-driffield-yo25-a2451-26",
-   "title": "Dispenser P/T 25 hours",
-   "employer": "Leven & Beeford Medical Practice",
-   "location": "DRIFFIELD YO25 8BA",
-   "pay": "£12.88 an hour",
-   "hours": "Part time, Permanent",
-   "category": "Pharmacy",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/A2451-26-0007",
-   "source": "NHS Jobs",
-   "fit": "good",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "We are looking for an experienced dispenser or someone willing to train, to work in our busy dispensary at Beeford surgery. Working with the dispensary team to deliver a high level of customer service and patient care to our dispensing patients."
   },
   {
    "id": "humber-teaching-nhs-foundation-peer-support-worker-hull-7f3112f9",
@@ -1330,22 +1330,6 @@
    "why": "Part-time GP practice care navigator in Beeford handling reception, appointments, phone calls, patient records and repeat prescriptions, and signposting patients to other services."
   },
   {
-   "id": "rtriibe-hlta-hull-hu4",
-   "title": "HLTA - Hull (HU4)",
-   "employer": "rTriibe Ltd (education agency)",
-   "location": "Hull HU4 (agency based HU5 1SW)",
-   "pay": "£95-£110 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aec27306693743436ac0b8b",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-11-16T06:54:19Z",
-   "why": "Agency higher level teaching assistant role in a Hull HU4 school, helping plan and deliver lessons; needs proven teaching assistant experience with additional responsibilities, an enhanced DBS and two recent references."
-  },
-  {
    "id": "rtriibe-semh-teaching-assistant-hull-hu5",
    "title": "SEMH Teaching Assistant - Hull",
    "employer": "rTriibe Ltd (education agency)",
@@ -1376,22 +1360,6 @@
    "fit": "good",
    "addedAt": "2026-11-15T13:53:45Z",
    "why": "Learning support assistant at a small specialist school for students aged 9-18 with social, emotional and mental health difficulties, helping teachers plan and support learning; enhanced DBS required."
-  },
-  {
-   "id": "compass-community-teaching-assistant-maternity-cover-beverley-hu17",
-   "title": "Teaching Assistant (maternity cover)",
-   "employer": "Compass Community (Compass Community Schools)",
-   "location": "Beverley HU17 0BS",
-   "pay": "£23,995 per year",
-   "hours": "Full time, fixed-term contract (maternity cover)",
-   "category": "Schools & SEN",
-   "closes": "2026-12-05",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aed515346cca5e1d9d875a0",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-15T13:53:45Z",
-   "why": "Teaching assistant maternity cover at a trauma-informed specialist school in Beverley, supporting children with SEMH and special educational needs one-to-one and in small groups."
   },
   {
    "id": "er24-support-worker-childrens-mental-health-crisis-hull-57533322",
@@ -1586,22 +1554,6 @@
    "why": "Personal, social and emotional care for residents at Berkeley House working with nurses and seniors; experienced and new carers welcome, training given."
   },
   {
-   "id": "choices-and-rights-female-pa-waking-nights-hull-hu5-ax866",
-   "title": "Female PA - waking nights (AX866)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU5 (Priory Road)",
-   "pay": "£13.43/hr",
-   "hours": "12-24 hrs/week, waking nights",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aec5f9086839092c870f3c6",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Female PA - waking nights (AX866) with Private employer via Choices and Rights Disability Coalition (Direct Payment) in Hull HU5 (Priory Road)."
-  },
-  {
    "id": "choices-and-rights-male-pa-hull-hu4-cx874",
    "title": "Male PA (CX874)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1616,22 +1568,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Active outings, structured play and toileting support for a high-energy child; male only (GOR)."
-  },
-  {
-   "id": "choices-and-rights-pa-for-a-12-year-old-boy-hull-hu3-cx930",
-   "title": "PA for a 12-year-old boy (CX930)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU3",
-   "pay": "£12.71/hr",
-   "hours": "4 hrs/week term time, 6 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-04",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aeb142ae0e8b4d9c50f0f40",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "One-to-one swimming and outings with close supervision and continence prompts; additional-needs experience advantageous, DBS paid."
   },
   {
    "id": "choices-and-rights-pa-for-a-13-year-old-hull-hu7-cx865",
@@ -1698,22 +1634,6 @@
    "why": "Accompany a non-verbal autistic boy and his mum on day trips with some personal care; DBS paid."
   },
   {
-   "id": "choices-and-rights-pa-for-a-5-year-old-boy-hull-hu7-cx888",
-   "title": "PA for a 5-year-old boy (CX888)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU7",
-   "pay": "£12.71/hr",
-   "hours": "3 hrs/week",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-10-28",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ae1fe74c85e5ec2da5fba17",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Outings, sensory play and continence care for an autistic boy with learning disabilities; SEND experience welcome, enhanced DBS paid."
-  },
-  {
    "id": "choices-and-rights-pa-for-a-6-year-old-boy-hull-hu4-cx884",
    "title": "PA for a 6-year-old boy (CX884)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1730,22 +1650,6 @@
    "why": "Personal care incl. nappy changes, safety supervision, play and park walks; DBS paid."
   },
   {
-   "id": "choices-and-rights-pa-for-a-7-year-old-wheelchair-user-holidays-hull-hu3-cx898",
-   "title": "PA for a 7-year-old wheelchair user - holidays (CX898)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU3",
-   "pay": "£12.71/hr",
-   "hours": "4 hrs/week school holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-10-28",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ae1bd3f9991b23a7be14b3e",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Outings, pad changes, bathing, dressing and lifting for a non-mobile boy; driving with room for wheelchair required."
-  },
-  {
    "id": "choices-and-rights-pa-for-a-lady-at-home-hull-hu9-ax2025",
    "title": "PA for a lady at home (AX2025)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1760,54 +1664,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care, light meals, help eating and drinking and some lifting; dementia/Alzheimer's experience preferred, DBS."
-  },
-  {
-   "id": "choices-and-rights-pa-for-a-sociable-lady-hull-hu9-ax1971",
-   "title": "PA for a sociable lady (AX1971)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU9",
-   "pay": "£12.71/hr + mileage",
-   "hours": "25-35 hrs/week",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-10-28",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ae1fe559991b23a7be2c653",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community access, appointments, a brain-injury support group, swimming and wheelchair assistance; vehicle access preferred, enhanced DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pa-for-a-young-lady-casual-hull-hu2-acx149",
-   "title": "PA for a young lady - casual (ACX149)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU2",
-   "pay": "£12.71/hr",
-   "hours": "Casual hours incl. 2 sleepovers/week",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-04",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aeb13f8e0e8b4d9c50f05f4",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Day-centre transport, meals, sleepovers, appointments and continence care; driver with vehicle preferred, DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pa-for-a-young-male-hull-hu3-cx798",
-   "title": "PA for a young male (CX798)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU3",
-   "pay": "£12.71/hr",
-   "hours": "4 hrs/week term time, 8 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aec5cc26693743436b24ac9",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community activities such as parks, malls and bus rides; DBS paid."
   },
   {
    "id": "choices-and-rights-pa-for-a-young-man-hull-hu6-cx616",
@@ -1874,54 +1730,6 @@
    "why": "Community trips, sensory activities and personal care for a child with SEN/autism; driver with vehicle essential, DBS paid."
   },
   {
-   "id": "choices-and-rights-pas-for-a-lady-in-her-own-home-hull-hu7-ax2028",
-   "title": "PAs for a lady in her own home (AX2028)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU7",
-   "pay": "£12.71/hr",
-   "hours": "Up to 56 hrs/week, day shifts 7 days",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aec60066693743436b2e0ab",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Showering, dressing, personal care, meals and housework; female only (GOR), DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pas-for-a-man-with-complex-needs-hull-hu7-acx032",
-   "title": "PAs for a man with complex needs (ACX032)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU7 (Bransholme)",
-   "pay": "£15.47/hr",
-   "hours": "Up to 36 day + 24 night hrs, 12-hr shifts incl. weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aec594586839092c86fda17",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Eating support, personal care and social activities for a 29-year-old wheelchair user; NVQ3 or equivalent care experience preferred, clean licence preferred, non-smoker, DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pas-for-a-young-woman-hull-hu9-ax1991",
-   "title": "PAs for a young woman (AX1991)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU9",
-   "pay": "£12.71/hr",
-   "hours": "51 hrs/week shared, incl. evenings and weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-10-21",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ad880b3dc16831235d77eba",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "PAs for a young woman (AX1991) with Private employer via Choices and Rights Disability Coalition (Direct Payment) in Hull HU9."
-  },
-  {
    "id": "choices-and-rights-personal-assistant-for-a-child-hull-hu4-cx873",
    "title": "Personal Assistant for a child (CX873)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1968,22 +1776,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Washing, dressing, housework, appointments and community access plus dog walks; female only (GOR), DBS, driver with own car preferred."
-  },
-  {
-   "id": "choices-and-rights-two-female-pas-for-a-young-girl-hull-hu9-cx677",
-   "title": "Two female PAs for a young girl (CX677)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU9",
-   "pay": "£15.88/hr",
-   "hours": "6 hrs/week weekends term time",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-10-21",
-   "url": "https://www.jobs.service.gov.uk/jobs/6ad880fbdc16831235d77f93",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Companion and facilitator on outings with focus on safety and sensory needs; female only (GOR), car driver preferred."
   },
   {
    "id": "choices-and-rights-two-pas-for-a-12-year-old-boy-2-1-hull-hu5-cx605",
@@ -2114,22 +1906,6 @@
    "why": "Personal care, PEG feeding support, hoisting and outings for a 12-year-old disabled girl; female only, driving licence helpful (adapted vehicle), enhanced DBS paid."
   },
   {
-   "id": "eryc-dp-direct-payment-worker-bridlington-eryc009579",
-   "title": "Direct Payment Worker (PA, 2:1)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£15/hr",
-   "hours": "4 hrs/week term time, 8 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009579",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "2:1 community support for a non-verbal 8-year-old autistic boy; own car and additional-needs experience required, enhanced DBS paid."
-  },
-  {
    "id": "eryc-dp-direct-payment-worker-cottingham-eryc009898",
    "title": "Direct Payment Worker (PA)",
    "employer": "Private employer via East Riding Council Direct Payments",
@@ -2160,22 +1936,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care and community outings for a 7-year-old autistic boy with sensory needs; own car and additional-needs experience required, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-driffield-eryc009168",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Driffield",
-   "pay": "£15/hr",
-   "hours": "c.20 hrs ad hoc + holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009168",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Personal care and community activities for a non-verbal 16-year-old with autism and severe LD who can challenge; own car, clean licence, aged 25+, SEN experience, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-direct-payment-worker-withernsea-eryc009699",
@@ -2720,38 +2480,6 @@
    "fit": "stretch",
    "addedAt": "2026-11-14T16:28:00Z",
    "why": "Senior role supporting people with enhanced needs and helping with rotas and medication; previous senior experience and Level 3 required."
-  },
-  {
-   "id": "voyage-care-support-worker-hull-hu12-6aed5163",
-   "title": "Support Worker",
-   "employer": "Voyage Care",
-   "location": "Hull HU12 8TX (residential service)",
-   "pay": "£12.72 - £14.22 per hour + enhancements",
-   "hours": "Full time, shifts 08-15, 15-22, 22-08",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aed51636a8a4971f91f0319",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:28:00Z",
-   "why": "Supporting people with autism and mental health needs with life skills and personal care; driving licence and DBS required."
-  },
-  {
-   "id": "voyage-care-support-worker-hull-hu9-6aed5164",
-   "title": "Support Worker",
-   "employer": "Voyage Care",
-   "location": "Hull HU9 4HU (residential service)",
-   "pay": "£12.93 - £14.43 per hour + enhancements",
-   "hours": "Full time, permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-05",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aed51646a8a4971f91f032c",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:28:00Z",
-   "why": "Helping people in a residential service build independence using Positive Behaviour Support; driving licence and DBS required."
   },
   {
    "id": "westcott-primary-school-achievement-support-assistant-hull",
