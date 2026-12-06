@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-06T03:58:28Z",
+ "updatedAt": "2026-12-06T16:25:13Z",
  "jobs": [
+  {
+   "id": "carebridge-recruitment-ltd-support-worker-kingston-upon-h-6b1578f8",
+   "title": "Support Worker",
+   "employer": "Carebridge Recruitment Ltd",
+   "location": "Kingston upon Hull",
+   "pay": "£12.71 to £19.06 an hour",
+   "hours": "Full-time Temporary",
+   "category": "Care & Support",
+   "closes": "2027-01-01",
+   "posted": "2026-12-06",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b1578f8bd563bc116d90fab",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-06T16:25:13Z",
+   "why": "Are you a support worker looking for a job in Hull? We are looking for caring, compassionate, and reliable Support Workers to join our team."
+  },
   {
    "id": "ukcil-autism-care-assistant-for-a-teenage-p-t-goole-6a16a2bd",
    "title": "Autism Care Assistant for a teenage  P/T@ £13.79/hr in Goole - FTE - £26.9k",
