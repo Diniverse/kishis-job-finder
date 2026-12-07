@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-06T16:25:13Z",
+ "updatedAt": "2026-12-07T01:14:30Z",
  "jobs": [
+  {
+   "id": "nhs-employer-advertised-via-nh-senior-administration-assistant-willerby-6b147355",
+   "title": "Senior Administration Assistant",
+   "employer": "NHS employer (advertised via NHS Jobs)",
+   "location": "Willerby, HU10 6ED",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full-time Contract",
+   "category": "Admin & Clerical",
+   "closes": "2026-12-20",
+   "posted": "2026-12-05",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b147355bd563bc116c9558d",
+   "source": "GOV.UK Find a Job",
+   "fit": "good",
+   "addedAt": "2026-12-07T01:14:30Z",
+   "why": "Senior Administration Assistant with NHS employer (advertised via NHS Jobs) in Willerby, HU10 6ED; see the advert for duties and requirements."
+  },
   {
    "id": "carebridge-recruitment-ltd-support-worker-kingston-upon-h-6b1578f8",
    "title": "Support Worker",
@@ -546,22 +562,6 @@
    "why": "Peer support worker in mental health services; personal lived experience of using mental health services is essential."
   },
   {
-   "id": "hull-trinity-house-academy-hlta-english-hull-hu3",
-   "title": "Higher Level Teaching Assistant (HLTA) for English",
-   "employer": "Hull Trinity House Academy (Delta Academies Trust)",
-   "location": "Hull, HU3 1UP",
-   "pay": "£30,515 - £33,119 FTE (from £26,362.80 actual)",
-   "hours": "Full-time, fixed term, start ASAP",
-   "category": "Schools & SEN",
-   "closes": "2026-12-06",
-   "posted": "2026-09-14",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-hlta-for-english-0c64c793-c68e-4be6-8117-50d34c08ddd3",
-   "source": "Teaching Vacancies",
-   "fit": "stretch",
-   "addedAt": "2026-11-27T13:52:00Z",
-   "why": "Full-time fixed-term higher level teaching assistant supporting English teaching at a Hull secondary academy and contributing to the development of support staff and pupils."
-  },
-  {
    "id": "aspire-academy-alternative-provision-tutor-teaching-assistant-hull",
    "title": "Alternative Provision Tutor / Teaching Assistant",
    "employer": "Aspire Academy",
@@ -1072,22 +1072,6 @@
    "fit": "good",
    "addedAt": "2026-11-19T06:50:04Z",
    "why": "Part-time personal assistant in Leconfield helping a young man with additional needs access outdoor and social activities; must be able to transport themselves; enhanced DBS paid for."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-preston-hedon-eryc008919",
-   "title": "Direct Payment Worker - Preston (near Hedon)",
-   "employer": "East Riding of Yorkshire Council (Direct Payments, private employer)",
-   "location": "Preston, near Hedon",
-   "pay": "£15 per hour",
-   "hours": "Part time, 4 hours a week, after school, weekends and holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-06",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=ERYC008919",
-   "source": "East Riding Council jobs",
-   "fit": "good",
-   "addedAt": "2026-11-19T06:50:04Z",
-   "why": "Part-time personal assistant supporting a 12-year-old autistic boy around Hedon to join football and youth clubs and build social skills; must be able to transport themselves; enhanced DBS required."
   },
   {
    "id": "barchester-senior-care-assistant-beverley-1566080314",
@@ -1746,38 +1730,6 @@
    "why": "Community trips, sensory activities and personal care for a child with SEN/autism; driver with vehicle essential, DBS paid."
   },
   {
-   "id": "choices-and-rights-personal-assistant-for-a-child-hull-hu4-cx873",
-   "title": "Personal Assistant for a child (CX873)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU4",
-   "pay": "£12.71/hr",
-   "hours": "12 hrs every 4 weeks, mainly weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-06",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aeda52a6a8a4971f925c762",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Emotional regulation, outings and personal care for an anxious child; female only (GOR), sensory-needs understanding ideal."
-  },
-  {
-   "id": "choices-and-rights-personal-assistant-for-a-disabled-lady-hull-hu7-ax030",
-   "title": "Personal Assistant for a disabled lady (AX030)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU7 (Sutton Park)",
-   "pay": "£12.71/hr + mileage",
-   "hours": "c.6 hrs every other weekend",
-   "category": "Care & Support",
-   "closes": "2026-12-06",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aeda58946cca5e1d9df4500",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Personal care, meals, domestic tasks and social activities; female only (GOR), driver preferred, dog lover."
-  },
-  {
    "id": "choices-and-rights-personal-assistant-for-a-woman-hull-hu7-ax2093",
    "title": "Personal Assistant for a woman (AX2093)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1792,22 +1744,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Washing, dressing, housework, appointments and community access plus dog walks; female only (GOR), DBS, driver with own car preferred."
-  },
-  {
-   "id": "choices-and-rights-two-pas-for-a-12-year-old-boy-2-1-hull-hu5-cx605",
-   "title": "Two PAs for a 12-year-old boy, 2:1 (CX605)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU5",
-   "pay": "£12.71/hr",
-   "hours": "6 hrs/week term time, 12 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-06",
-   "posted": "2026-11-06",
-   "url": "https://www.jobs.service.gov.uk/jobs/6aeda557fa4a125cbdc04334",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "2:1 community support with wheelchair help when overwhelmed; car drivers preferred, DBS paid."
   },
   {
    "id": "cs-uk-recruitment-ltd-senior-support-worker-hull-hu9-5he-7494",
