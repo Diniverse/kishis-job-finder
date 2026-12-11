@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-10T18:20:05Z",
+ "updatedAt": "2026-12-11T09:46:00Z",
  "jobs": [
+  {
+   "id": "frederick-holmes-school-senior-specialist-teaching-learning-supp-hull-5751d8305220",
+   "title": "Senior (Specialist) Teaching & Learning Support Assistant",
+   "employer": "Frederick Holmes School",
+   "location": "Hull, HU6 8JJ",
+   "pay": "£30,515 - £33,119 FTE, £23,717 - £25,741 Actual",
+   "hours": "Full time Permanent",
+   "category": "Schools & SEN",
+   "closes": "2027-01-04",
+   "posted": "2026-12-11",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/senior-specialist-teaching-learning-support-assistant-5a84175b-234b-47aa-9450-5751d8305220",
+   "source": "Teaching Vacancies",
+   "fit": "stretch",
+   "addedAt": "2026-12-11T09:46:00Z",
+   "why": "SENIOR (SPECIALIST) TEACHING & LEARNING SUPPORT ASSISTANT FREDERICK HOLMES SCHOOL Grade & Scale point: 6, Scp 14-19 Salary: £30,515 - £33,119 FTE, £23,717 - £24,741 Actual, £15.82 - £17.17/hr Hours of work: 33.33 hours per week, Monday - Friday Contract:…"
+  },
+  {
+   "id": "creative-support-senior-support-worker-kingston-upon-h-6b1ad0ff",
+   "title": "Senior Support Worker",
+   "employer": "Creative Support",
+   "location": "Kingston upon Hull",
+   "pay": "£13.95 to £14.05 an hour",
+   "hours": "Full-time Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-04",
+   "posted": "2026-12-10",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b1ad0ff992c2b7d1972d7d1",
+   "source": "GOV.UK Find a Job",
+   "fit": "stretch",
+   "addedAt": "2026-12-11T09:46:00Z",
+   "why": "We are seeking a warm, compassionate and proactive Senior Support Worker to provide person-centred care and support to our services users."
+  },
   {
    "id": "haxby-group-hull-clinical-support-administrator-hull-hu7-3jq-a4103-26-00000",
    "title": "Clinical Support Administrator",
@@ -674,38 +706,6 @@
    "why": "Band 2 part-time ward clerk on an infectious diseases ward at Castle Hill Hospital handling ward reception, phones, records and admissions paperwork."
   },
   {
-   "id": "mountbatten-primary-school-achievement-support-assistant-hull-3fa6dbac6fdc",
-   "title": "Achievement Support Assistant",
-   "employer": "Mountbatten Primary School",
-   "location": "Hull, East Yorkshire, HU9 4HR",
-   "pay": "£27,274.00 - £28,153.00 Annually (FTE)",
-   "hours": "Part time Fixed term",
-   "category": "Schools & SEN",
-   "closes": "2026-12-10",
-   "posted": "2026-11-30",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-b9bb019b-5373-43c2-bbcf-3fa6dbac6fdc",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-11-30T13:45:19Z",
-   "why": "Achievement Support Assistant 30 Hours per week 8.30am - 3.30pm - Monday, Tuesday, Wednesday and Friday, 8.30am-2.15pm (Term time only) £18,533.24 - £19,130.54 (Actual) Initially fixed term until August 2027."
-  },
-  {
-   "id": "bridlington-school-level-3-teaching-assistant-inclusion-bridlington-bridlington",
-   "title": "Level 3 Teaching Assistant (Inclusion)",
-   "employer": "Bridlington School",
-   "location": "Bridlington, YO16 4QU",
-   "pay": "£22,229.00 Annually (Actual)",
-   "hours": "Part time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-10",
-   "posted": "2026-11-30",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-teaching-assistant-inclusion-bridlington-school-bridlington",
-   "source": "Teaching Vacancies",
-   "fit": "stretch",
-   "addedAt": "2026-11-30T13:45:19Z",
-   "why": "This is a new role at Bridlington School created to meet the needs of our SEND and vulnerable students working exclusively within the Gateway/Junction."
-  },
-  {
    "id": "wolfreton-school-and-sixth-for-teaching-assistant-level-2-hull-f715541b17ee",
    "title": "Teaching Assistant - Level 2",
    "employer": "Wolfreton School and Sixth Form College",
@@ -720,22 +720,6 @@
    "fit": "good",
    "addedAt": "2026-11-30T13:45:19Z",
    "why": "Wolfreton School and Sixth Form College is seeking to appoint a Level 2 Teaching Assistant to join our Learning Support (SEND) team. Wolfreton is part of The Consortium Academy Trust."
-  },
-  {
-   "id": "hull-university-teaching-hospi-nuclear-medicine-senior-support-worker-cottingham-hu16-c9356-26",
-   "title": "Nuclear Medicine Senior Support Worker",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Cottingham HU16 5JQ",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Part time, Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-27",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00025",
-   "source": "NHS Jobs",
-   "fit": "stretch",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "Band 3 Senior Support Worker - Nuclear Medicine"
   },
   {
    "id": "hull-university-teaching-hospi-senior-administrator-cottingham-hu16-c9356-26",
@@ -784,38 +768,6 @@
    "fit": "strong",
    "addedAt": "2026-11-28T06:05:47Z",
    "why": "We have an exciting opportunity for an experienced, enthusiastic and highly motivated Care Navigator to join our well-established and friendly practice."
-  },
-  {
-   "id": "huth-administrator-paediatric-secretaries-womens-childrens-6b080c8e",
-   "title": "Administrator (Band 2) – Paediatric Secretaries",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Women & Children's Hospital, Hull HU3 2JZ",
-   "pay": "£25,272 per annum (pro rata)",
-   "hours": "Part-time, permanent (a full-time listing for the same team is also on Find a Job)",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-10",
-   "posted": "2026-11-26",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b080c8ef4e9f3c4273f8abd",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-26T13:52:00Z",
-   "why": "Band 2 administrator in the paediatric secretaries department at the Women & Children's Hospital, handling phones, clinic lists and patient contact; no previous NHS experience needed."
-  },
-  {
-   "id": "humber-associate-practitioner-neurodiversity-mental-health-hull-94afe3bc",
-   "title": "Associate Practitioner (Band 4)",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Hull",
-   "pay": "£28,392 - £31,157 per annum",
-   "hours": "37.5 hrs/week, permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-10",
-   "posted": "2026-11-26",
-   "url": "https://www.jobclerk.com/job/associate-practitioner/94afe3bc-64ba-401f-9043-e5ebae970f50",
-   "source": "Job Clerk",
-   "fit": "stretch",
-   "addedAt": "2026-11-26T13:52:00Z",
-   "why": "Band 4 associate practitioner in a mental health service working with neurodiverse children and adults; mental health experience and the ability to work without direct supervision required."
   },
   {
    "id": "skills-4-pharmacy-pharmacy-assistant-apprenticeship-beverley-6b0718ec",
@@ -1072,22 +1024,6 @@
    "fit": "good",
    "addedAt": "2026-11-19T06:50:04Z",
    "why": "Part-time personal assistant role in Hessle supporting a young man with autism and learning difficulties with personal care, activities and getting out in the community; must be able to transport themselves."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-howden-eryc009880",
-   "title": "Direct Payment Worker - Howden",
-   "employer": "East Riding of Yorkshire Council (Direct Payments, private employer)",
-   "location": "Howden",
-   "pay": "£14 per hour",
-   "hours": "Part time, 6 hours a week, Monday to Friday; permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=ERYC009880",
-   "source": "East Riding Council jobs",
-   "fit": "stretch",
-   "addedAt": "2026-11-19T06:50:04Z",
-   "why": "Part-time support role in Howden helping a young adult with Asperger's and social anxiety build independence and join community activities; driving licence, vehicle and business insurance required."
   },
   {
    "id": "eryc-dp-direct-payment-worker-leconfield-eryc008540",
@@ -1522,22 +1458,6 @@
    "why": "Personal, social and emotional care for residents at Berkeley House working with nurses and seniors; experienced and new carers welcome, training given."
   },
   {
-   "id": "choices-and-rights-male-pa-hull-hu4-cx874",
-   "title": "Male PA (CX874)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU4",
-   "pay": "£12.71/hr",
-   "hours": "12 hrs every 4 weeks, mostly weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af2f7cd57f727c85b0de60e",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Active outings, structured play and toileting support for a high-energy child; male only (GOR)."
-  },
-  {
    "id": "choices-and-rights-pa-for-a-13-year-old-hull-hu7-cx865",
    "title": "PA for a 13-year-old (CX865)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1584,22 +1504,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Social and leisure activities, travel training on public transport and personal care; DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pa-for-a-4-year-old-boy-holidays-hull-hu9-cx892",
-   "title": "PA for a 4-year-old boy - holidays (CX892)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU9",
-   "pay": "£12.71/hr",
-   "hours": "4 hrs/week school holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af2f82fefb020ed9803541a",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Accompany a non-verbal autistic boy and his mum on day trips with some personal care; DBS paid."
   },
   {
    "id": "choices-and-rights-pa-for-a-6-year-old-boy-hull-hu4-cx884",
@@ -1650,22 +1554,6 @@
    "why": "Personal care, appointments, outings and hobbies (swimming, bowling, football) for a young man; DBS paid."
   },
   {
-   "id": "choices-and-rights-pa-for-a-young-man-with-asd-hull-hu5-acx177",
-   "title": "PA for a young man with ASD (ACX177)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU5",
-   "pay": "£12.71/hr",
-   "hours": "5 hrs/week, weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af2f71e57f727c85b0dcd5f",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community trips (museums, stations, walks) building trust with a 26-year-old autistic man."
-  },
-  {
    "id": "choices-and-rights-pa-for-an-8-year-old-boy-holidays-hull-hu3-cx906",
    "title": "PA for an 8-year-old boy - holidays (CX906)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1680,22 +1568,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Swimming, park trips and walks for a boy with no sense of danger; autism/SEND experience desirable, DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pa-for-an-8-year-old-boy-hull-hu8-cx678",
-   "title": "PA for an 8-year-old boy (CX678)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU8",
-   "pay": "£12.71/hr + mileage",
-   "hours": "5-12 hrs/week incl. some weekends/evenings",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af2f7f9efb020ed98034dee",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community trips, sensory activities and personal care for a child with SEN/autism; driver with vehicle essential, DBS paid."
   },
   {
    "id": "choices-and-rights-personal-assistant-for-a-woman-hull-hu7-ax2093",
@@ -1762,38 +1634,6 @@
    "why": "Medication, personal care and community activities for a boy with autism, ADHD, learning difficulties and epilepsy; must transport self and child, SEN knowledge, epilepsy medication training, enhanced DBS paid."
   },
   {
-   "id": "eryc-dp-direct-payment-worker-beverley-eryc008937",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Beverley",
-   "pay": "£15/hr",
-   "hours": "4 hrs/week term time, 6 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc008937",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "One-to-one play, community activities and toileting support for a 5-year-old boy with high needs; suitable transport needed, experience not essential, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-beverley-eryc009166",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Beverley",
-   "pay": "£15-£16/hr",
-   "hours": "8 hrs/week term time, 14 hrs holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009166",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Supervision, personal care prompts and community activities for a 12-year-old boy with additional needs; additional-needs experience, must transport self, enhanced DBS paid."
-  },
-  {
    "id": "eryc-dp-direct-payment-worker-beverley-eryc009257",
    "title": "Direct Payment Worker (PA)",
    "employer": "Private employer via East Riding Council Direct Payments",
@@ -1824,22 +1664,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care and community outings for a 7-year-old autistic boy with sensory needs; own car and additional-needs experience required, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-withernsea-eryc009699",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Withernsea",
-   "pay": "£15/hr",
-   "hours": "4 hrs/week flexible incl. some weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009699",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Social and community activities and transport for a child with additional needs; full driving licence with own car and SEN experience required, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-support-worker-bridlington-eryc009697",
@@ -1936,22 +1760,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Support Workers / Carers (PA) with Private employer via East Riding Council Direct Payments in Bridlington."
-  },
-  {
-   "id": "gmp-pharma-ltd-care-assistant-flexible-agency-work-hull-and-east-yorkshire",
-   "title": "Care Assistant - Flexible Agency Work",
-   "employer": "GMP Pharma Ltd",
-   "location": "Hull & East Yorkshire (Hull, Cottingham, Hessle, Anlaby, Willerby, Beverley, Hedon)",
-   "pay": "Meets national minimum wage",
-   "hours": "Part time, flexible days/nights/weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-10",
-   "posted": "2026-11-10",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af3178e57f727c85b1266da",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Agency shifts in care homes, nursing homes, home care and supported living giving personal care, mobility and meal support; DBS required, care experience and qualifications desirable not essential."
   },
   {
    "id": "mencap-waking-night-support-worker-bridlington-yo16-36293",
