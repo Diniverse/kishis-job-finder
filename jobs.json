@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-11T09:46:00Z",
+ "updatedAt": "2026-12-12T04:14:33Z",
  "jobs": [
+  {
+   "id": "bridlington-school-level-3-teaching-assistant-inclusion-bridlington-bridlington",
+   "title": "Level 3 Teaching Assistant (Inclusion)",
+   "employer": "Bridlington School",
+   "location": "Bridlington, YO16 4QU",
+   "pay": "£22,229.00 Annually (Actual)",
+   "hours": "Part time Permanent",
+   "category": "Schools & SEN",
+   "closes": "2026-12-12",
+   "posted": "2026-11-30",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/level-3-teaching-assistant-inclusion-bridlington-school-bridlington",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-12T04:14:33Z",
+   "why": "This is a new role at Bridlington School created to meet the needs of our SEND and vulnerable students working exclusively within the Gateway/Junction."
+  },
+  {
+   "id": "creative-support-relief-waking-night-extra-care-support-w-kingston-upon-h-6b1c0845",
+   "title": "Relief Waking Night Extra Care Support Worker",
+   "employer": "Creative Support",
+   "location": "Kingston upon Hull",
+   "pay": "from £13.45 an hour",
+   "hours": "Part-time Permanent",
+   "category": "Care & Support",
+   "closes": "2026-12-18",
+   "posted": "2026-12-11",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b1c0845992c2b7d19918622",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-12T04:14:33Z",
+   "why": "We have an exciting and rewarding opportunity at our Extra Care service in Hull. We are a large extra care service which provides care and support for older adults with a range of additional needs within their own homes."
+  },
   {
    "id": "frederick-holmes-school-senior-specialist-teaching-learning-supp-hull-5751d8305220",
    "title": "Senior (Specialist) Teaching & Learning Support Assistant",
@@ -450,22 +482,6 @@
    "why": "Band 2 part-time morning administrator for a hospital dermatology department at Castle Hill Hospital."
   },
   {
-   "id": "thorpepark-academy-achievement-support-assistant-ta-hull-ca83c1990f29",
-   "title": "Achievement Support Assistant (TA)",
-   "employer": "Thorpepark Academy",
-   "location": "Hull, East Yorkshire, HU6 9EG",
-   "pay": "£18,533.00 - £19,130.00 Annually (Actual)",
-   "hours": "Part time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-12-04",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-ta-d9b5cc50-fc21-43d0-9021-ca83c1990f29",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-04T16:06:16Z",
-   "why": "Permanent primary school teaching assistant, 30 hours a week term time."
-  },
-  {
    "id": "city-health-care-partnership-c-senior-administrator-hull-hu9-2lj-e9810-26-00024",
    "title": "Senior Administrator",
    "employer": "City Health Care Partnership CIC",
@@ -512,22 +528,6 @@
    "fit": "good",
    "addedAt": "2026-12-04T13:44:30Z",
    "why": "Part-time maternity-cover teaching and care assistant at a Hull primary academy from January 2027."
-  },
-  {
-   "id": "st-vincent-s-voluntary-catholi-achievement-support-assistant-hull-a8bdef8728e8",
-   "title": "Achievement Support Assistant",
-   "employer": "St Vincent's Voluntary Catholic Academy",
-   "location": "Hull, HU5 2QR",
-   "pay": "10462 actual annual",
-   "hours": "Part time Fixed term",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-12-03",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-a291a1de-2750-499b-a534-a8bdef8728e8",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-03T13:44:35Z",
-   "why": "Part-time fixed-term Level 2 teaching assistant at a Hull Catholic primary academy."
   },
   {
    "id": "tweendykes-school-specialist-teaching-assistant-hull-033e53a9306f",
@@ -1074,22 +1074,6 @@
    "why": "Bank care assistant at a Bupa care home in east Hull providing personal, social and emotional care to residents and supporting nurses and senior carers; paid induction, free meal and DBS provided."
   },
   {
-   "id": "eryc-dp-direct-payment-worker-beverley-eryc009909",
-   "title": "Direct Payment Worker (female, 10 hours)",
-   "employer": "Private individual via East Riding Direct Payments (external vacancy)",
-   "location": "Beverley",
-   "pay": "£14.50 per hour",
-   "hours": "10 hours per week: Wednesday evening plus 5 one-hour morning sessions, permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-11",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009909",
-   "source": "East Riding Council Jobs",
-   "fit": "good",
-   "addedAt": "2026-11-18T06:51:00Z",
-   "why": "Female direct payment worker supporting one person at home with personal care, meals, medication including insulin, and trips out; own car with business insurance and enhanced DBS required."
-  },
-  {
    "id": "eryc-dp-support-worker-swanland-eryc009868",
    "title": "Support Worker (autism, term time + holidays)",
    "employer": "Private family via East Riding Direct Payments (external vacancy)",
@@ -1170,22 +1154,6 @@
    "why": "Agency carer and senior carer shifts in residential and nursing homes around Bridlington supporting residents with dementia; previous care home and dementia experience required."
   },
   {
-   "id": "rtriibe-teaching-assistant-level-3-hull-hu5-6af40800",
-   "title": "Teaching Assistant Level 3 - Hull",
-   "employer": "rTriibe Ltd (education agency)",
-   "location": "Hull HU5 1SW",
-   "pay": "£85.46 to £100 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af408005ddccbfd39b09259",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-11-17T06:51:00Z",
-   "why": "Temporary agency teaching assistant role in Hull schools; requires a Level 3 Teaching Assistant qualification, enhanced DBS and two recent references."
-  },
-  {
    "id": "bluebird-care-hull-beverley-care-worker-hull-96009128605",
    "title": "Care Worker",
    "employer": "Bluebird Care Hull & Beverley",
@@ -1218,22 +1186,6 @@
    "why": "Home care assistant supporting clients in Hull with personal care, mobility, meals, care plans and records, and driving clients to appointments; a valid driving licence and basic IT skills are required."
   },
   {
-   "id": "gp-practice-care-navigator-14-75h-beeford-yo25-6af42f67",
-   "title": "Care Navigator (part time, 14.75 hours)",
-   "employer": "GP practice in Beeford (advertised via NHS Jobs)",
-   "location": "Beeford YO25 8BA",
-   "pay": "From £12.88 an hour",
-   "hours": "Part time, 14.75 hours per week, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af42f6757f727c85b303837",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-16T13:51:37Z",
-   "why": "Part-time GP practice care navigator in Beeford greeting patients, booking appointments, handling calls, records and repeat prescriptions, and signposting patients to other services."
-  },
-  {
    "id": "gp-practice-care-navigator-beeford-yo25",
    "title": "Care Navigator (part time, 16.25 hours)",
    "employer": "GP practice in Beeford (advertised via NHS Jobs)",
@@ -1248,22 +1200,6 @@
    "fit": "good",
    "addedAt": "2026-11-16T06:54:19Z",
    "why": "Part-time GP practice care navigator in Beeford handling reception, appointments, phone calls, patient records and repeat prescriptions, and signposting patients to other services."
-  },
-  {
-   "id": "rtriibe-semh-teaching-assistant-hull-hu5",
-   "title": "SEMH Teaching Assistant - Hull",
-   "employer": "rTriibe Ltd (education agency)",
-   "location": "Hull HU5 1SW",
-   "pay": "£85.46-£100 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af4080157f727c85b2c3092",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-16T06:54:19Z",
-   "why": "Agency teaching assistant role supporting children with social, emotional and mental health (SEMH) needs in Hull schools; needs SEMH experience, an enhanced DBS and two recent references."
   },
   {
    "id": "er24-support-worker-childrens-mental-health-crisis-hull-57533322",
@@ -1328,38 +1264,6 @@
    "fit": "strong",
    "addedAt": "2026-11-15T13:53:45Z",
    "why": "Flexible relief role providing customer-focused care and support to residents of supported housing services in Hull, covering shifts as needed."
-  },
-  {
-   "id": "rtriibe-sen-teaching-assistant-hull-hu5",
-   "title": "SEN Teaching Assistant - Hull",
-   "employer": "rTriibe Ltd (education agency)",
-   "location": "Hull HU5 1SW",
-   "pay": "£85.46 - £100 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af40800efb020ed9821e8d9",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-15T13:53:45Z",
-   "why": "Agency teaching assistant role supporting pupils with additional needs in Hull schools; support-role experience, enhanced DBS and two references required."
-  },
-  {
-   "id": "rtriibe-teaching-assistant-hull-hu5",
-   "title": "Teaching Assistant - Hull",
-   "employer": "rTriibe Ltd (education agency)",
-   "location": "Hull HU5 1SW",
-   "pay": "£85.46 - £100 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af407ff5ddccbfd39b09257",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-15T13:53:45Z",
-   "why": "Agency teaching assistant role supporting pupils and teachers in Hull classrooms; experience with children, enhanced DBS and two references required."
   },
   {
    "id": "tradewind-eyfs-teaching-assistant-hull-57509164",
@@ -1490,22 +1394,6 @@
    "why": "2:1 supervision, continence and personal care and outings for a non-verbal teenage girl; female only (GOR), access to a car, DBS paid."
   },
   {
-   "id": "choices-and-rights-pa-for-a-19-year-old-male-hull-hu5-ax2107",
-   "title": "PA for a 19-year-old male (AX2107)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU5",
-   "pay": "£12.71/hr",
-   "hours": "8 hrs/week",
-   "category": "Care & Support",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af43047efb020ed982612fe",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Social and leisure activities, travel training on public transport and personal care; DBS paid."
-  },
-  {
    "id": "choices-and-rights-pa-for-a-6-year-old-boy-hull-hu4-cx884",
    "title": "PA for a 6-year-old boy (CX884)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1522,22 +1410,6 @@
    "why": "Personal care incl. nappy changes, safety supervision, play and park walks; DBS paid."
   },
   {
-   "id": "choices-and-rights-pa-for-a-lady-at-home-hull-hu9-ax2025",
-   "title": "PA for a lady at home (AX2025)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU9",
-   "pay": "£12.71/hr",
-   "hours": "10-30 hrs/week",
-   "category": "Care & Support",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af47fdb5ddccbfd39bf97d2",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Personal care, light meals, help eating and drinking and some lifting; dementia/Alzheimer's experience preferred, DBS."
-  },
-  {
    "id": "choices-and-rights-pa-for-a-young-man-hull-hu6-cx616",
    "title": "PA for a young man (CX616)",
    "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
@@ -1552,22 +1424,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care, appointments, outings and hobbies (swimming, bowling, football) for a young man; DBS paid."
-  },
-  {
-   "id": "choices-and-rights-pa-for-an-8-year-old-boy-holidays-hull-hu3-cx906",
-   "title": "PA for an 8-year-old boy - holidays (CX906)",
-   "employer": "Private employer via Choices and Rights Disability Coalition (Direct Payment)",
-   "location": "Hull HU3",
-   "pay": "£12.71/hr",
-   "hours": "6 hrs/week school holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-11",
-   "posted": "2026-11-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af456e0efb020ed982b6b41",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Swimming, park trips and walks for a boy with no sense of danger; autism/SEND experience desirable, DBS paid."
   },
   {
    "id": "choices-and-rights-personal-assistant-for-a-woman-hull-hu7-ax2093",
@@ -1760,22 +1616,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Support Workers / Carers (PA) with Private employer via East Riding Council Direct Payments in Bridlington."
-  },
-  {
-   "id": "mencap-waking-night-support-worker-bridlington-yo16-36293",
-   "title": "Waking Night Support Worker",
-   "employer": "Mencap",
-   "location": "Bridlington YO16",
-   "pay": "£12.71/hr",
-   "hours": "18 hrs/week, 2 nights 10pm-7am incl. weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-11",
-   "posted": "2026-11-12",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af5401f5ddccbfd39d53a92",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Waking night support for people with a learning disability at home: checks, toileting, light household tasks and records; enhanced DBS and references, must already have right to work."
   },
   {
    "id": "prime-life-loran-house-carer-care-assistant-care-support-worker-hull",
