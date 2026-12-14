@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-13T09:59:54Z",
+ "updatedAt": "2026-12-14T02:30:04Z",
  "jobs": [
+  {
+   "id": "humber-teaching-nhs-foundation-bank-healthcare-assistant-hull-b60cceb4",
+   "title": "Bank Healthcare Assistant",
+   "employer": "Humber Teaching NHS Foundation Trust",
+   "location": "Hull, England",
+   "pay": "£25,760 - £27,476 paid per hour",
+   "hours": "Bank: 0 hour contract",
+   "category": "Healthcare Assistant",
+   "closes": "2026-12-18",
+   "posted": "2026-12-14",
+   "url": "https://www.jobclerk.com/job/bank-healthcare-assistant/b60cceb4-da3d-40d7-96ea-0cb9d37c83eb",
+   "source": "Job Clerk",
+   "fit": "strong",
+   "addedAt": "2026-12-14T02:30:04Z",
+   "why": "To comply with safeguarding regulations we are only able to accept applicants from candidates who are over 18. An exciting opportunity has arisen for Healthcare Assistants to join our Humbelievable bank and support services throughout the Trust."
+  },
   {
    "id": "ukcil-personal-care-assistant-for-young-adult-goole-6a16a288",
    "title": "Personal Care Assistant for young adult 14 hrs per week @ £13.25/hr",
@@ -530,22 +546,6 @@
    "why": "Part-time maternity-cover teaching and care assistant at a Hull primary academy from January 2027."
   },
   {
-   "id": "tweendykes-school-specialist-teaching-assistant-hull-033e53a9306f",
-   "title": "Specialist Teaching Assistant",
-   "employer": "Tweendykes School",
-   "location": "Hull, HU7 4PW",
-   "pay": "£26,428 - £27,274 FTE, £19,985 - £20,625 Actual",
-   "hours": "Part time, full time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-13",
-   "posted": "2026-12-03",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/specialist-teaching-assistant-7db71e08-9f43-4ea3-943e-033e53a9306f",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-03T13:44:35Z",
-   "why": "Permanent specialist teaching and learning support assistant at a special school for pupils aged 3-19 with severe learning difficulties, 32.5 hours a week term time."
-  },
-  {
    "id": "yorkshire-health-partners-ltd-administrative-assistant-south-cave-hu15-b0464-26-0021",
    "title": "Administrative Assistant",
    "employer": "Yorkshire Health Partners Ltd",
@@ -560,22 +560,6 @@
    "fit": "strong",
    "addedAt": "2026-12-03T06:44:03Z",
    "why": "Full-time administrative assistant for a primary care provider handling clinical data entry, appointments, referrals, rotas, diaries and meeting support."
-  },
-  {
-   "id": "chiltern-primary-school-teaching-assistant-level-2-hull",
-   "title": "Teaching Assistant Level 2",
-   "employer": "Chiltern Primary School",
-   "location": "Hull, HU3 3PL",
-   "pay": "£19,736.00 - £20,368.00 Annually (Actual)",
-   "hours": "Part time Fixed term",
-   "category": "Schools & SEN",
-   "closes": "2026-12-13",
-   "posted": "2026-11-11",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-level-2-76d147fc-4c9a-4cc0-9ce9-24f5ae5636d9",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-03T06:44:03Z",
-   "why": "Fixed-term Level 2 teaching assistant at a Hull primary school, 32.5 hours a week term time."
   },
   {
    "id": "city-health-care-partnership-c-dental-receptionist-hull-hu6-9bx-e9810-26-00018",
@@ -720,38 +704,6 @@
    "fit": "good",
    "addedAt": "2026-11-30T13:45:19Z",
    "why": "Wolfreton School and Sixth Form College is seeking to appoint a Level 2 Teaching Assistant to join our Learning Support (SEND) team. Wolfreton is part of The Consortium Academy Trust."
-  },
-  {
-   "id": "hull-university-teaching-hospi-senior-administrator-cottingham-hu16-c9356-26",
-   "title": "Senior Administrator",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Cottingham HU16 5JQ",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Part time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-13",
-   "posted": "2026-11-27",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00032",
-   "source": "NHS Jobs",
-   "fit": "good",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "Band 3 Senior Administrator"
-  },
-  {
-   "id": "hull-university-teaching-hospi-administrator-hull-hu16-5jq-c9356-26",
-   "title": "Administrator",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Hull HU16 5JQ",
-   "pay": "£25,272 a year",
-   "hours": "Part time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-13",
-   "posted": "2026-11-27",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00031",
-   "source": "NHS Jobs",
-   "fit": "strong",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "Hub 14 - Band 2 Administrator"
   },
   {
    "id": "leven-beeford-medical-practice-care-navigator-p-t-18-hours-beverley-hu17-5-a2451-26",
@@ -1362,38 +1314,6 @@
    "why": "Personal, social and emotional care for residents at Berkeley House working with nurses and seniors; experienced and new carers welcome, training given."
   },
   {
-   "id": "cs-uk-recruitment-ltd-senior-support-worker-hull-hu9-5he-7494",
-   "title": "Senior Support Worker (children's residential home)",
-   "employer": "CS UK Recruitment Ltd",
-   "location": "Hull HU9 5HE",
-   "pay": "£28,080-£37,440 a year",
-   "hours": "Full time, 36-48 hrs/week, days and nights",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "2026-11-13",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af6f5f85ddccbfd39039ca5",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Lead the shift in a children's home, carry out care plans, manage medication and incident reports; NVQ/QCF Level 3 in Health & Social Care plus similar experience required."
-  },
-  {
-   "id": "cs-uk-recruitment-ltd-support-worker-hull-hu9-5he-7493",
-   "title": "Support Worker (children's residential home)",
-   "employer": "CS UK Recruitment Ltd",
-   "location": "Hull HU9 5HE",
-   "pay": "£27,144-£36,192 a year",
-   "hours": "Full time, 36-48 hrs/week, days and nights",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "2026-11-13",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af6f5ed57f727c85b7f8636",
-   "source": "jobs.service.gov.uk (DWP Work Hub)",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "3:1/4:1 support in a children's home including personal care, medication, behaviours that challenge and care records; NVQ/QCF L2-3 in Health & Social Care and similar experience asked for, night work included."
-  },
-  {
    "id": "eryc-dp-direct-payment-worker-anlaby-eryc009456",
    "title": "Direct Payment Worker (PA)",
    "employer": "Private employer via East Riding Council Direct Payments",
@@ -1456,54 +1376,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care, meals, shopping, housework and community activities; female only (GOR), must transport self, care experience desirable, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-support-worker-bridlington-eryc009853",
-   "title": "Support Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£14.50/hr employed (£17 self-employed)",
-   "hours": "6 hrs/week flexible",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009853",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community access, life skills and emotional support for a 20-year-old woman with mental health needs, ADHD and autism; own car and additional-needs/mental health experience required, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-support-worker-bridlington-eryc009894",
-   "title": "Support Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£14/hr employed (£18 self-employed)",
-   "hours": "6 hrs/week flexible",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009894",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Community activities and confidence-building for an 18-year-old male with suspected autism and selective mutism; male only, additional-needs experience, must transport self, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-support-worker-hessle-eryc009892",
-   "title": "Support Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Hessle",
-   "pay": "£13.50/hr employed (£18 self-employed)",
-   "hours": "2.5 hrs/week flexible",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009892",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Meals, household chores and community access for a woman with CFS, ADHD and EUPD with parenting support; female only (GOR), driving ideally, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-support-workers-bridlington-eryc009508",
@@ -1810,22 +1682,6 @@
    "why": "Home-care visits giving personal care, meals and medication help; driving licence and vehicle essential."
   },
   {
-   "id": "randox-laboratories-bank-phlebotomist-hull-26-bphu",
-   "title": "Bank Phlebotomist",
-   "employer": "Randox Laboratories Ltd (Randox Health)",
-   "location": "Hull, HU1 3JX (Hull and surrounding area)",
-   "pay": "Competitive hourly rates (listed as meeting national minimum wage)",
-   "hours": "Bank / zero-hours, no guaranteed hours; shifts likely 7am-7pm, may include weekends",
-   "category": "Lab & Phlebotomy",
-   "closes": "2026-12-13",
-   "posted": "2026-11-13",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af6fbe157f727c85b804c8b",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:28:00Z",
-   "why": "Taking blood and urine samples and health measurements at Randox Health Hull; driving licence, Hep B vaccination and enhanced DBS needed; training given."
-  },
-  {
    "id": "support-solutions-female-support-worker-beverley-supsol-bev-pt-hc",
    "title": "Part-Time Female Support Worker (Drivers Only)",
    "employer": "Support Solutions (Yorkshire)",
@@ -1840,22 +1696,6 @@
    "fit": "strong",
    "addedAt": "2026-11-14T16:28:00Z",
    "why": "Evening home-care visits; female applicants, driving licence and own vehicle required."
-  },
-  {
-   "id": "voyage-care-senior-support-worker-hull-hu9-6af7e4e4",
-   "title": "Senior Support Worker",
-   "employer": "Voyage Care",
-   "location": "Hull HU9 4HZ (residential service)",
-   "pay": "£13.96 - £15.46 per hour",
-   "hours": "Full time, permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-13",
-   "posted": "2026-11-14",
-   "url": "https://www.jobs.service.gov.uk/jobs/6af7e4e457f727c85b978d6c",
-   "source": "GOV.UK Find a Job",
-   "fit": "stretch",
-   "addedAt": "2026-11-14T16:28:00Z",
-   "why": "Senior role supporting people with enhanced needs and helping with rotas and medication; previous senior experience and Level 3 required."
   },
   {
    "id": "westwood-care-assistant-hull-240424",
