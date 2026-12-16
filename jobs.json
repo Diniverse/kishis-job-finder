@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-15T16:50:25Z",
+ "updatedAt": "2026-12-16T08:56:36Z",
  "jobs": [
+  {
+   "id": "craven-primary-academy-teaching-assistant-level-2-eyfs-7913-hull-mary-academy",
+   "title": "Teaching Assistant Level 2 (EYFS) (7913)",
+   "employer": "Craven Primary Academy",
+   "location": "Hull, HU9 2DR",
+   "pay": "£26,847.00 - £27,709.00 Annually (FTE)",
+   "hours": "Part time Permanent",
+   "category": "Schools & SEN",
+   "closes": "2027-01-03",
+   "posted": "2026-11-20",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-level-2-eyfs-7913-craven-primary-academy",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-16T08:56:36Z",
+   "why": "Craven Primary Academy are looking to appoint a Teaching Assistant Level 2 to join our academy in December 2026 on a part time, permanent basis, to work in EYFS."
+  },
+  {
+   "id": "east-park-primary-school-achievement-support-assistant-hull-3f3b9432a43f",
+   "title": "Achievement Support Assistant",
+   "employer": "East Park Primary School",
+   "location": "Hull, HU8 0JU",
+   "pay": "£10,225.00 - £10,554.00 Annually (Actual)",
+   "hours": "Part time Permanent",
+   "category": "Schools & SEN",
+   "closes": "2027-01-04",
+   "posted": "2026-12-11",
+   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-ebd7335d-4e8e-4fea-a76c-3f3b9432a43f",
+   "source": "Teaching Vacancies",
+   "fit": "good",
+   "addedAt": "2026-12-16T08:56:36Z",
+   "why": "Job Overview We are looking for a highly motivated, enthusiastic and effective Achievement Support Assistant to join our hardworking and dedicated staff."
+  },
+  {
+   "id": "bupa-care-assistant-hull-6ab15667",
+   "title": "Care Assistant",
+   "employer": "Bupa",
+   "location": "Hull, HU9 4UW",
+   "pay": "Not specified",
+   "hours": "Full-time Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-15",
+   "posted": "2026-09-21",
+   "url": "https://www.jobs.service.gov.uk/jobs/6ab156670ce7317280d71a7b",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-16T08:56:36Z",
+   "why": "Job Description: Care Assistant Berkeley House Care Home 2 Berkeley Court, Greenwich Avenue, Bilton Grange, Hull HU9 4UW Salary: £12.75 - £13.75 dependent on experience and qualifications Day and Night Shifts available Permanent contract."
+  },
   {
    "id": "the-ridings-medical-group-prescription-administrator-brough-hu15-1ay-a0361-26-00000",
    "title": "Prescription Administrator",
@@ -304,22 +352,6 @@
    "fit": "stretch",
    "addedAt": "2026-12-10T18:20:05Z",
    "why": "Specialist Treatment and Recovery Service (STaRS) is a unique, multi-disciplinary team offering community adult mental health rehabilitation services working with people across Hull and the East Riding of Yorkshire."
-  },
-  {
-   "id": "aspire-academy-higher-level-teaching-assistant-kingston-upon-h-45c86754c4b4",
-   "title": "Higher Level Teaching Assistant",
-   "employer": "Aspire Academy",
-   "location": "Kingston-upon-Hull, HU9 5DE",
-   "pay": "£23,728.55 - £25,710.14 Annually (Actual)",
-   "hours": "Full time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-15",
-   "posted": "2026-12-09",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-020c7fd3-1726-45a7-a851-45c86754c4b4",
-   "source": "Teaching Vacancies",
-   "fit": "stretch",
-   "addedAt": "2026-12-10T18:20:05Z",
-   "why": "We are looking for someone who: Is passionate about helping every child succeed and flourish Brings creativity, patience and positivity to the classroom Values strong relationships with pupils, families and colleagues Is a team player who contributes to the…"
   },
   {
    "id": "aspire-academy-alternative-provision-tutor-teaching-ass-kingston-upon-h-ea7b98cc30d0",
@@ -770,22 +802,6 @@
    "why": "Band 3 full-time senior administration assistant for an NHS trust, based at Goole (DN14 6AE); duties in the attached job description."
   },
   {
-   "id": "alderman-cogan-s-church-of-eng-teaching-assistant-eyfs-hull-mary-academy",
-   "title": "Teaching Assistant - EYFS",
-   "employer": "Alderman Cogan's Church of England Primary Academy",
-   "location": "Hull, HU9 3HJ",
-   "pay": "£26,427.00 - £27,274.00 Annually (FTE)",
-   "hours": "Full time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-15",
-   "posted": "2026-12-01",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-eyfs-alderman-cogan-s-church-of-england-primary-academy",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-02T04:32:43Z",
-   "why": "Permanent Level 2 teaching assistant in Early Years at a Hull primary academy, 32.5 hours a week term time."
-  },
-  {
    "id": "hull-trinity-house-academy-teaching-assistant-level-2-hull-7503",
    "title": "Teaching Assistant Level 2 (7503)",
    "employer": "Hull Trinity House Academy",
@@ -800,22 +816,6 @@
    "fit": "good",
    "addedAt": "2026-11-20T13:52:36Z",
    "why": "Permanent part-time teaching assistant at a Hull secondary academy, supporting pupils' access to learning and helping manage the classroom; enhanced DBS required."
-  },
-  {
-   "id": "roos-church-of-england-volunta-teaching-assistant-hull-36b30d1ba530",
-   "title": "Teaching Assistant",
-   "employer": "Roos Church of England Voluntary Controlled Primary School",
-   "location": "Hull, HU12 0HB",
-   "pay": "£20,855 - £21,187",
-   "hours": "Term time: 31:50 hours per week Fixed term - end date 31st August 2032 or until the child leaves whichever is the sooner (named child contract)",
-   "category": "Schools & SEN",
-   "closes": "2026-12-15",
-   "posted": "2026-12-01",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/teaching-assistant-e92213a7-c4ca-47bf-969e-36b30d1ba530",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-01T13:45:08Z",
-   "why": "Long-term named-child teaching assistant post at a village primary school, about 31.5 hours a week term time."
   },
   {
    "id": "leven-beeford-medical-practice-care-navigator-p-t-18-hours-beverley-hu17-5-a2451-26",
@@ -896,22 +896,6 @@
    "fit": "stretch",
    "addedAt": "2026-11-21T11:10:00Z",
    "why": "Senior support worker sharing operational management of a large extra care housing service for older adults, working with social services and families."
-  },
-  {
-   "id": "gp-practice-care-navigator-receptionist-hessle-hu13-9lz-6b0076fa",
-   "title": "Care Navigator / Receptionist",
-   "employer": "GP practice in Hessle (advertised via NHS Jobs)",
-   "location": "Hessle, HU13 9LZ",
-   "pay": "£12.91 to £13.17 an hour",
-   "hours": "Full-time, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-15",
-   "posted": "2026-11-20",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b0076fa63180293520f8b5a",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-21T11:10:00Z",
-   "why": "GP surgery care navigator and receptionist role greeting patients, booking and amending appointments, answering calls, signposting patients to the right service and keeping records on the clinical system."
   },
   {
    "id": "home-instead-beverley-hull-community-care-assistant-57535347",
