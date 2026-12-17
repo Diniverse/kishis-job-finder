@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T20:19:09Z",
+ "updatedAt": "2026-12-17T03:16:50Z",
  "jobs": [
   {
    "id": "aspire-academy-higher-level-teaching-assistant-kingston-upon-h-1d21cff91d42",
@@ -594,22 +594,6 @@
    "why": "Mersey Primary Academy are looking to appoint a SEN Support Officer (SENSO) to join our academy in January 2027 on a part time, permanent basis."
   },
   {
-   "id": "st-john-of-beverley-catholic-p-achievement-support-assistant-beverley-emy-beverley",
-   "title": "Achievement Support Assistant",
-   "employer": "St John of Beverley Catholic Primary School - a Catholic voluntary academy",
-   "location": "Beverley, HU17 0BU",
-   "pay": "9809 actual per annum",
-   "hours": "Part time Fixed term",
-   "category": "Schools & SEN",
-   "closes": "2026-12-16",
-   "posted": "2026-12-02",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/achievement-support-assistant-st-john-of-beverley-catholic-primary-school-a-catholic-voluntary-academy-beverley",
-   "source": "Teaching Vacancies",
-   "fit": "good",
-   "addedAt": "2026-12-08T19:33:50Z",
-   "why": "The Directors of St Cuthbert’s Roman Catholic Academy Trust are looking to appoint an enthusiastic, inspiring, and highly motivated Achievement Support Assistant (L2 TA) to work as part of the team at St John of Beverley VC Academy supporting teaching and…"
-  },
-  {
    "id": "cs-uk-recruitment-ltd-support-worker-hu9-5he-6b17ee73",
    "title": "Support Worker",
    "employer": "CS UK Recruitment Ltd",
@@ -754,38 +738,6 @@
    "why": "Autism Care Assistant for a teenage P/T@ £13.79/hr in Goole - FTE - £26.9k Apply at UKCIL.com. Reference: c2b9ab6e I am looking for a friendly, easy-going and reliable person to become a positive role model and buddy to a 17-year-old young man."
   },
   {
-   "id": "nhs-employer-advertised-via-nh-dental-receptionist-bridlington-6b14725f",
-   "title": "Dental Receptionist",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Bridlington, YO16 4QP",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full-time Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-12-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b14725fbd563bc116c943eb",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-12-05T22:19:55Z",
-   "why": "Dental Receptionist with NHS employer (advertised via NHS Jobs) in Bridlington, YO16 4QP; see the advert for duties and requirements."
-  },
-  {
-   "id": "city-health-care-partnership-c-senior-health-social-care-assistant-city-hull-6b131035",
-   "title": "Senior Health & Social Care Assistant",
-   "employer": "City Health Care Partnership CIC",
-   "location": "Hull, HU6 9BX",
-   "pay": "£25,760 - £27,476 pa/pr",
-   "hours": "Full-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-16",
-   "posted": "2026-12-04",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b131035bd563bc116b44b7e",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-05T01:51:04Z",
-   "why": "Band 3 senior health and social care assistant supporting patients in their own homes with personal care and agreed clinical tasks; Level 2 in adult health and social care or equivalent experience."
-  },
-  {
    "id": "compass-community-residential-support-worker-cottingham-6afe77df",
    "title": "Residential Support Worker",
    "employer": "Compass Community",
@@ -850,70 +802,6 @@
    "why": "Part-time maternity-cover teaching and care assistant at a Hull primary academy from January 2027."
   },
   {
-   "id": "yorkshire-health-partners-ltd-administrative-assistant-south-cave-hu15-b0464-26-0021",
-   "title": "Administrative Assistant",
-   "employer": "Yorkshire Health Partners Ltd",
-   "location": "South Cave HU15 2HG",
-   "pay": "£12.82 an hour",
-   "hours": "Full time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-12-02",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/B0464-26-0021",
-   "source": "NHS Jobs",
-   "fit": "strong",
-   "addedAt": "2026-12-03T06:44:03Z",
-   "why": "Full-time administrative assistant for a primary care provider handling clinical data entry, appointments, referrals, rotas, diaries and meeting support."
-  },
-  {
-   "id": "city-health-care-partnership-c-dental-receptionist-hull-hu6-9bx-e9810-26-00018",
-   "title": "Dental Receptionist",
-   "employer": "City Health Care Partnership CIC",
-   "location": "Hull HU6 9BX",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-12-02",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/E9810-26-00018",
-   "source": "NHS Jobs",
-   "fit": "good",
-   "addedAt": "2026-12-02T13:44:18Z",
-   "why": "Band 3 receptionist for a community dental service welcoming patients, booking appointments and supporting patients who may be anxious or need extra help."
-  },
-  {
-   "id": "humber-teaching-nhs-foundation-administration-officer-beverley-hu17-9-c9338-26-00043",
-   "title": "Administration Officer",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Beverley HU17 9BA",
-   "pay": "£28,392 to £31,157 a year",
-   "hours": "Full time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-12-02",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9338-26-00043",
-   "source": "NHS Jobs",
-   "fit": "stretch",
-   "addedAt": "2026-12-02T13:44:18Z",
-   "why": "Band 4 full-time administration officer for an NHS mental health and community trust in Beverley; duties in the attached job description."
-  },
-  {
-   "id": "humber-teaching-nhs-foundation-senior-administration-assistant-bev-dn14-6ae-c9338-26-00042",
-   "title": "Senior Administration Assistant",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Goole DN14 6AE",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-12-02",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9338-26-00042",
-   "source": "NHS Jobs",
-   "fit": "good",
-   "addedAt": "2026-12-02T13:44:18Z",
-   "why": "Band 3 full-time senior administration assistant for an NHS trust, based at Goole (DN14 6AE); duties in the attached job description."
-  },
-  {
    "id": "hull-trinity-house-academy-teaching-assistant-level-2-hull-7503",
    "title": "Teaching Assistant Level 2 (7503)",
    "employer": "Hull Trinity House Academy",
@@ -928,22 +816,6 @@
    "fit": "good",
    "addedAt": "2026-11-20T13:52:36Z",
    "why": "Permanent part-time teaching assistant at a Hull secondary academy, supporting pupils' access to learning and helping manage the classroom; enhanced DBS required."
-  },
-  {
-   "id": "leven-beeford-medical-practice-care-navigator-p-t-18-hours-beverley-hu17-5-a2451-26",
-   "title": "Care Navigator P/T 18 hours",
-   "employer": "Leven & Beeford Medical Practice",
-   "location": "Beverley HU17 5NL",
-   "pay": "£12.88 an hour",
-   "hours": "Part time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-16",
-   "posted": "2026-11-25",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/A2451-26-00000",
-   "source": "NHS Jobs",
-   "fit": "strong",
-   "addedAt": "2026-11-28T06:05:47Z",
-   "why": "We have an exciting opportunity for an experienced, enthusiastic and highly motivated Care Navigator to join our well-established and friendly practice."
   },
   {
    "id": "skills-4-pharmacy-pharmacy-assistant-apprenticeship-beverley-6b0718ec",
@@ -1296,22 +1168,6 @@
    "fit": "good",
    "addedAt": "2026-11-17T06:51:00Z",
    "why": "Senior care assistant leading and supervising day shifts at a care home, case managing residents, care planning and medication administration; NVQ Level 3 desirable."
-  },
-  {
-   "id": "nurseplus-healthcarer-carers-senior-carers-bridlington-6afb2c0d",
-   "title": "Healthcarer: Carers & Senior Carers",
-   "employer": "Nurse Plus UK Ltd (Nurseplus)",
-   "location": "Bridlington YO15 3NT",
-   "pay": "£12.85 to £32 per hour",
-   "hours": "Part time, flexible agency day and night shifts",
-   "category": "Care & Support",
-   "closes": "2026-12-16",
-   "posted": "2026-11-16",
-   "url": "https://www.jobs.service.gov.uk/jobs/6afb2c0d8bdf4a80f095fd59",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-17T06:51:00Z",
-   "why": "Agency carer and senior carer shifts in residential and nursing homes around Bridlington supporting residents with dementia; previous care home and dementia experience required."
   },
   {
    "id": "bluebird-care-hull-beverley-care-worker-hull-96009128605",
@@ -1920,22 +1776,6 @@
    "fit": "strong",
    "addedAt": "2026-11-14T16:28:00Z",
    "why": "Home-care support with personal care, medication and household tasks; driving licence and vehicle required."
-  },
-  {
-   "id": "daylewis-pharmacy-assistant-newland-ave",
-   "title": "Pharmacy Assistant / Dispenser",
-   "employer": "Day Lewis Pharmacy",
-   "location": "Newland Avenue, Hull HU5 3BG",
-   "pay": "Competitive + benefits",
-   "hours": "34 hrs a week, permanent",
-   "category": "Pharmacy",
-   "closes": "2026-12-16",
-   "posted": "",
-   "url": "https://careers.daylewis.co.uk/departments/vacancies",
-   "source": "Day Lewis careers",
-   "fit": "strong",
-   "addedAt": "2026-11-14T15:30:00Z",
-   "why": "Pharmacy assistant and dispenser role in a community pharmacy on Newland Avenue."
   },
   {
    "id": "superdrug-dispenser-whitefriargate",
