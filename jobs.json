@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-20T01:57:09Z",
+ "updatedAt": "2026-12-20T09:27:01Z",
  "jobs": [
+  {
+   "id": "hull-city-council-care-officer-hull-6b23b75b",
+   "title": "Care Officer",
+   "employer": "Hull City Council",
+   "location": "Hull, HU8 9SL",
+   "pay": "£31,525 to £34,237 a year",
+   "hours": "Full-time Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-13",
+   "posted": "2026-12-17",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b23b75b68ad1bc6c143fec0",
+   "source": "GOV.UK Find a Job",
+   "fit": "stretch",
+   "addedAt": "2026-12-20T09:27:01Z",
+   "why": "Number of Vacancies: 0 Time Type: Full time Worker Type: Regular Proposed Interview Date: Wednesday, January 27, 2027 Hours of Work: 37 Hiring Manager:"
+  },
   {
    "id": "woodland-primary-school-achievement-support-assistant-send-kingston-upon-h-sistant-send",
    "title": "Achievement Support Assistant (SEND)",
