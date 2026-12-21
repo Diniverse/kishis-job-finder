@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-21T02:11:06Z",
+ "updatedAt": "2026-12-21T10:41:16Z",
  "jobs": [
+  {
+   "id": "nhs-employer-advertised-via-nh-senior-administration-assistant-hull-6b1bdc86",
+   "title": "Senior Administration Assistant",
+   "employer": "NHS employer (advertised via NHS Jobs)",
+   "location": "Hull, HU6 8QG",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full-time Contract",
+   "category": "Admin & Clerical",
+   "closes": "2026-12-29",
+   "posted": "2026-12-11",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b1bdc86e312fcc9e0c37533",
+   "source": "GOV.UK Find a Job",
+   "fit": "good",
+   "addedAt": "2026-12-21T10:41:16Z",
+   "why": "Senior Administration Assistant with NHS employer (advertised via NHS Jobs) in Hull, HU6 8QG; see the advert for duties and requirements."
+  },
   {
    "id": "humber-teaching-nhs-foundation-health-care-support-worker-millview-cour-hull-04689ced",
    "title": "Health Care Support Worker - Millview Court",
