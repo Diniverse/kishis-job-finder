@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-20T22:26:59Z",
+ "updatedAt": "2026-12-21T02:11:06Z",
  "jobs": [
+  {
+   "id": "humber-teaching-nhs-foundation-health-care-support-worker-millview-cour-hull-04689ced",
+   "title": "Health Care Support Worker - Millview Court",
+   "employer": "Humber Teaching NHS Foundation Trust",
+   "location": "Hull, England",
+   "pay": "£25,760 - £27,476 per annum",
+   "hours": "Permanent",
+   "category": "Healthcare Assistant",
+   "closes": "2027-01-04",
+   "posted": "2026-12-21",
+   "url": "https://www.jobclerk.com/job/health-care-support-worker-millview-court/04689ced-63c9-43af-ad1b-c11da92cbb6a",
+   "source": "Job Clerk",
+   "fit": "strong",
+   "addedAt": "2026-12-21T02:11:06Z",
+   "why": "Mill View Court is looking for an enthusiastic and compassionate Band 3 Healthcare Assistant to join our supportive multidisciplinary team."
+  },
   {
    "id": "hull-city-council-care-officer-hull-6b23b75b",
    "title": "Care Officer",
@@ -914,22 +930,6 @@
    "why": "Are you looking to develop your career in hospital pharmacy and play an important role in supporting safe and effective use of medicines?"
   },
   {
-   "id": "nhs-employer-advertised-via-nh-senior-administration-assistant-willerby-6b147355",
-   "title": "Senior Administration Assistant",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Willerby, HU10 6ED",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full-time Contract",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-20",
-   "posted": "2026-12-05",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b147355bd563bc116c9558d",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-12-07T01:14:30Z",
-   "why": "Senior Administration Assistant with NHS employer (advertised via NHS Jobs) in Willerby, HU10 6ED; see the advert for duties and requirements."
-  },
-  {
    "id": "carebridge-recruitment-ltd-support-worker-kingston-upon-h-6b1578f8",
    "title": "Support Worker",
    "employer": "Carebridge Recruitment Ltd",
@@ -1008,22 +1008,6 @@
    "fit": "strong",
    "addedAt": "2026-11-26T06:52:00Z",
    "why": "GP practice receptionist greeting patients, answering calls, supporting a total-triage and online consultation system, booking appointments and keeping patient records on EMIS Web."
-  },
-  {
-   "id": "huth-therapy-assistant-acute-frailty-medicine-6b00682b",
-   "title": "Therapy Assistant (Band 3) – Acute & Frailty Medicine",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Hull HU3 2JZ (may work at any Trust site)",
-   "pay": "£25,760 - £27,476 pro rata, per annum",
-   "hours": "37.5 hrs/week Mon-Fri plus 1 in 5 weekends (listed as part-time, permanent)",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-20",
-   "posted": "2026-11-20",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b00682b2ad5e699fa68df33",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-11-23T06:50:00Z",
-   "why": "Band 3 therapy assistant in acute and frailty medicine delivering rehabilitation under therapists, Monday to Friday plus a 1 in 5 weekend rota."
   },
   {
    "id": "creative-support-senior-support-worker-cecil-gardens-hull-54457230",
@@ -1216,22 +1200,6 @@
    "fit": "strong",
    "addedAt": "2026-11-18T13:48:57Z",
    "why": "Bank care assistant at a Bupa care home in east Hull providing personal, social and emotional care to residents and supporting nurses and senior carers; paid induction, free meal and DBS provided."
-  },
-  {
-   "id": "eryc-dp-support-worker-swanland-eryc009868",
-   "title": "Support Worker (autism, term time + holidays)",
-   "employer": "Private family via East Riding Direct Payments (external vacancy)",
-   "location": "Swanland, North Ferriby",
-   "pay": "£15 per hour employed / £18 self-employed",
-   "hours": "4 hours per fortnight in term time, 4 hours per week in holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-20",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009868",
-   "source": "East Riding Council Jobs",
-   "fit": "stretch",
-   "addedAt": "2026-11-18T06:51:00Z",
-   "why": "Small-hours support worker taking an autistic person to community activities and giving emotional support; own car required, autism experience preferred."
   },
   {
    "id": "gsl-education-semh-teaching-assistant-hull-118826",
@@ -1504,22 +1472,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Personal care, meals, shopping, housework and community activities; female only (GOR), must transport self, care experience desirable, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-support-workers-bridlington-eryc009508",
-   "title": "Support Workers (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£14.50/hr",
-   "hours": "Weekends 9am-1pm, flexible",
-   "category": "Care & Support",
-   "closes": "2026-12-20",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009508",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Bathing, dressing, meals, laundry, shopping and hobbies for a 56-year-old woman with complex needs; female only (GOR), driving helpful, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-support-workers-carers-bridlington-eryc009875",
