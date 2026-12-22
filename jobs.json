@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-21T20:16:31Z",
+ "updatedAt": "2026-12-22T03:56:36Z",
  "jobs": [
+  {
+   "id": "nhs-employer-advertised-via-nh-healthcare-assistant-market-weighton-6af5e5c3",
+   "title": "Healthcare Assistant",
+   "employer": "NHS employer (advertised via NHS Jobs)",
+   "location": "Market Weighton, YO43 3EQ",
+   "pay": "from £27,976 a year",
+   "hours": "Full-time Permanent",
+   "category": "Healthcare Assistant",
+   "closes": "2026-12-30",
+   "posted": "2026-11-12",
+   "url": "https://www.jobs.service.gov.uk/jobs/6af5e5c357f727c85b62b1a1",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-22T03:56:36Z",
+   "why": "Priory Hospital Market Weighton £27,976 per annum Full time - 40 hours per week Priory Hospital Market Weighton has an opportunity for a Healthcare Assistant to join our team."
+  },
   {
    "id": "nhs-employer-advertised-via-nh-senior-administration-assistant-hull-6b1bdc86",
    "title": "Senior Administration Assistant",
@@ -930,22 +946,6 @@
    "why": "About Us Fulbridge Social Care is a 25-year established industry leading Children’s Residential Care agency, we specialise in supporting children within residential, Independent living 16+, SEND education and supportive living settings nationwide."
   },
   {
-   "id": "hull-university-teaching-hospi-higher-level-pharmacy-support-worker-med-hull-hu32jz-c9356-26-00053",
-   "title": "Higher Level Pharmacy Support Worker - Medicines Management",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Hull HU32JZ",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full time, Part time, Permanent",
-   "category": "Pharmacy",
-   "closes": "2026-12-21",
-   "posted": "2026-12-07",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00053",
-   "source": "NHS Jobs",
-   "fit": "stretch",
-   "addedAt": "2026-12-08T04:26:05Z",
-   "why": "Are you looking to develop your career in hospital pharmacy and play an important role in supporting safe and effective use of medicines?"
-  },
-  {
    "id": "carebridge-recruitment-ltd-support-worker-kingston-upon-h-6b1578f8",
    "title": "Support Worker",
    "employer": "Carebridge Recruitment Ltd",
@@ -1456,22 +1456,6 @@
    "fit": "strong",
    "addedAt": "2026-11-14T17:27:00Z",
    "why": "Senior carer role in a Hull residential care home on 07:45–20:00 shifts; previous care experience required."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-driffield-eryc009133",
-   "title": "Direct Payment Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Driffield",
-   "pay": "£18/hr",
-   "hours": "6 hrs/week in school holidays",
-   "category": "Care & Support",
-   "closes": "2026-12-21",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009133",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Personal care and community outings for a 7-year-old autistic boy with sensory needs; own car and additional-needs experience required, enhanced DBS paid."
   },
   {
    "id": "eryc-dp-support-worker-bridlington-eryc009697",
