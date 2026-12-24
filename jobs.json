@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:43:51Z",
+ "updatedAt": "2026-12-24T03:19:26Z",
  "jobs": [
   {
    "id": "humber-teaching-nhs-foundation-senior-administration-assistant-driffield-yo25-c9338-26-00081",
@@ -962,22 +962,6 @@
    "why": "WE'RE RECRUITING! Experienced Complex Care Support Workers – Hull Are you an experienced Support Worker with specialist complex care training? We want to hear from you!"
   },
   {
-   "id": "nhs-employer-advertised-via-nh-administrator-hull-6b197384",
-   "title": "Administrator",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Hull, HU3 2JZ",
-   "pay": "from £25,272 a year",
-   "hours": "Full-time Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-23",
-   "posted": "2026-12-09",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b197384e312fcc9e082785a",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-10T01:32:24Z",
-   "why": "Administrator with NHS employer (advertised via NHS Jobs) in Hull, HU3 2JZ; see the advert for duties and requirements."
-  },
-  {
    "id": "mersey-primary-academy-sen-support-officer-7969-hull-officer-7969",
    "title": "SEN Support Officer (7969)",
    "employer": "Mersey Primary Academy",
@@ -1122,22 +1106,6 @@
    "why": "Permanent part-time teaching assistant at a Hull secondary academy, supporting pupils' access to learning and helping manage the classroom; enhanced DBS required."
   },
   {
-   "id": "gp-practice-receptionist-anlaby-hu10-7jr-6b071054",
-   "title": "Receptionist",
-   "employer": "GP practice in Anlaby (advertised via NHS Jobs)",
-   "location": "Anlaby, HU10 7JR",
-   "pay": "From £12.89 an hour",
-   "hours": "Full-time, permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-23",
-   "posted": "2026-11-25",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b0710543940099fbb3b8fcd",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-11-26T06:52:00Z",
-   "why": "GP practice receptionist greeting patients, answering calls, supporting a total-triage and online consultation system, booking appointments and keeping patient records on EMIS Web."
-  },
-  {
    "id": "creative-support-senior-support-worker-cecil-gardens-hull-54457230",
    "title": "Senior Support Worker – Cecil Gardens Extra Care",
    "employer": "Creative Support",
@@ -1264,38 +1232,6 @@
    "fit": "good",
    "addedAt": "2026-11-19T06:50:04Z",
    "why": "Casual bank admin role in a Barchester care home in Bridlington: phones, filing, supporting managers, greeting visitors and showing families around; needs good computer skills and a confident phone manner."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-hessle-eryc009884",
-   "title": "Direct Payment Worker - Hessle",
-   "employer": "East Riding of Yorkshire Council (Direct Payments, private employer)",
-   "location": "Hessle",
-   "pay": "£16 per hour",
-   "hours": "Part time, 4 hours a week, flexible rota",
-   "category": "Care & Support",
-   "closes": "2026-12-23",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=ERYC009884",
-   "source": "East Riding Council jobs",
-   "fit": "good",
-   "addedAt": "2026-11-19T06:50:04Z",
-   "why": "Part-time personal assistant role in Hessle supporting a young man with autism and learning difficulties with personal care, activities and getting out in the community; must be able to transport themselves."
-  },
-  {
-   "id": "eryc-dp-direct-payment-worker-leconfield-eryc008540",
-   "title": "Direct Payment Worker - Leconfield",
-   "employer": "East Riding of Yorkshire Council (Direct Payments, private employer)",
-   "location": "Leconfield (near Beverley)",
-   "pay": "£16 to £17 per hour",
-   "hours": "Part time, 4 hours a week, flexible rota; permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-23",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=ERYC008540",
-   "source": "East Riding Council jobs",
-   "fit": "good",
-   "addedAt": "2026-11-19T06:50:04Z",
-   "why": "Part-time personal assistant in Leconfield helping a young man with additional needs access outdoor and social activities; must be able to transport themselves; enhanced DBS paid for."
   },
   {
    "id": "barchester-senior-care-assistant-beverley-1566080314",
@@ -1538,22 +1474,6 @@
    "why": "Agency Achievement Support Assistant work in Hull primary schools and academies, supporting pupils' learning individually and in small groups and promoting positive behaviour; needs a TA qualification or equivalent experience and an enhanced DBS."
   },
   {
-   "id": "eryc-dp-direct-payment-worker-hessle-eryc009885",
-   "title": "Direct Payment Worker (child with autism)",
-   "employer": "Private employer via East Riding Direct Payments",
-   "location": "Hessle",
-   "pay": "£16 per hour",
-   "hours": "Part time, 4 hours per week, flexible rota",
-   "category": "Care & Support",
-   "closes": "2026-12-23",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009885",
-   "source": "East Riding Council Jobs",
-   "fit": "strong",
-   "addedAt": "2026-11-14T17:27:00Z",
-   "why": "Female support worker for a 7-year-old girl with autism in Hessle: personal care, community outings and social activities, enhanced DBS paid for."
-  },
-  {
    "id": "hamshaw-court-senior-carer-hull-96009125219",
    "title": "Senior Carer",
    "employer": "Hamshaw Court (Belvedere Care Homes)",
@@ -1600,38 +1520,6 @@
    "fit": "good",
    "addedAt": "2026-11-14T16:50:13Z",
    "why": "Support Workers / Carers (PA) with Private employer via East Riding Council Direct Payments in Bridlington."
-  },
-  {
-   "id": "prime-life-loran-house-carer-care-assistant-care-support-worker-hull",
-   "title": "Carer / Care Assistant / Care Support Worker",
-   "employer": "Prime Life (Loran House)",
-   "location": "Hull",
-   "pay": "",
-   "hours": "Full time or part time",
-   "category": "Care & Support",
-   "closes": "",
-   "posted": "2026-10-24",
-   "url": "https://www.carehome.co.uk/jobs/job.cfm/id/96009120334",
-   "source": "carehome.co.uk",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Care assistant / care support worker vacancies at Loran House care home in Hull; no formal qualifications required and full training given."
-  },
-  {
-   "id": "prime-life-westerlands-care-village-carer-care-assistant-care-support-worker-brough",
-   "title": "Carer / Care Assistant / Care Support Worker",
-   "employer": "Prime Life (Westerlands Care Village)",
-   "location": "Brough",
-   "pay": "",
-   "hours": "Full time or part time",
-   "category": "Care & Support",
-   "closes": "",
-   "posted": "2026-10-24",
-   "url": "https://www.carehome.co.uk/jobs/job.cfm/id/96009120369",
-   "source": "carehome.co.uk",
-   "fit": "strong",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Care assistant / care support worker vacancies at Westerlands Care Village in Brough; no formal qualifications required and full training given."
   },
   {
    "id": "barchester-bank-care-assistant-beverley-1571925831",
