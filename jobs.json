@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-26T10:06:12Z",
+ "updatedAt": "2026-12-26T16:52:02Z",
  "jobs": [
+  {
+   "id": "barchester-healthcare-care-home-administrator-hull-hu7-4fg-e0177-26-01524",
+   "title": "Care Home Administrator",
+   "employer": "Barchester Healthcare",
+   "location": "Hull HU7 4FG",
+   "pay": "£30,400 a year",
+   "hours": "Full time, Part time, Permanent",
+   "category": "Admin & Clerical",
+   "closes": "2027-02-22",
+   "posted": "2026-12-26",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/E0177-26-01524",
+   "source": "NHS Jobs",
+   "fit": "stretch",
+   "addedAt": "2026-12-26T16:52:02Z",
+   "why": "Barchester Healthcare are looking for an experienced and dedicated Administrator to join our team and play a pivotal role within the home's management team."
+  },
   {
    "id": "humber-teaching-nhs-foundation-apprentice-healthcare-assistant-hull-6d7bfb8e",
    "title": "Apprentice Healthcare Assistant",
