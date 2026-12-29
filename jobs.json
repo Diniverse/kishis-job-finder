@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-29T11:04:52Z",
+ "updatedAt": "2026-12-29T18:52:19Z",
  "jobs": [
+  {
+   "id": "city-health-care-partnership-c-dental-receptionist-withernsea-hu19-e9810-26-00051",
+   "title": "Dental Receptionist",
+   "employer": "City Health Care Partnership CIC",
+   "location": "Withernsea HU19 2QB",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Part time, Permanent",
+   "category": "Admin & Clerical",
+   "closes": "2027-01-05",
+   "posted": "2026-12-29",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/E9810-26-00051",
+   "source": "NHS Jobs",
+   "fit": "good",
+   "addedAt": "2026-12-29T18:52:19Z",
+   "why": "This is a great opportunity to develop your skills in dental services while helping patients receive safe, high-quality care."
+  },
+  {
+   "id": "humber-teaching-nhs-foundation-health-care-support-worker-newbridges-hull-hu9-2bh-c9338-26-00088",
+   "title": "Health Care Support Worker - Newbridges",
+   "employer": "Humber Teaching NHS Foundation Trust",
+   "location": "Hull HU9 2BH",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full time, Permanent",
+   "category": "Healthcare Assistant",
+   "closes": "2027-01-12",
+   "posted": "2026-12-29",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9338-26-00088",
+   "source": "NHS Jobs",
+   "fit": "strong",
+   "addedAt": "2026-12-29T18:52:19Z",
+   "why": "To comply with safeguarding regulations we are only able to accept applicants from candidates who are over 18."
+  },
   {
    "id": "city-health-care-partnership-c-health-centre-receptionist-hull-hu3-4ae-e9810-26-00049",
    "title": "Health Centre Receptionist",
