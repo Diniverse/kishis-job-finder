@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-12-30T00:42:48Z",
+ "updatedAt": "2026-12-30T10:49:23Z",
  "jobs": [
+  {
+   "id": "hull-university-teaching-hospi-senior-peri-operative-support-worker-hull-hu3-2jz-c9356-26-00113",
+   "title": "Senior Peri-Operative Support Worker",
+   "employer": "Hull University Teaching Hospitals NHS Trust",
+   "location": "Hull HU3 2JZ",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full time, Part time, Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-13",
+   "posted": "2026-12-30",
+   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00113",
+   "source": "NHS Jobs",
+   "fit": "strong",
+   "addedAt": "2026-12-30T10:49:23Z",
+   "why": "The Senior Theatre Support Worker plays a key role in supporting the safe, effective and efficient delivery of perioperative care within Main Theatres at Hull Royal Infirmary."
+  },
+  {
+   "id": "hull-university-teaching-hospi-senior-healthcare-support-worker-hull-6b23b889",
+   "title": "Senior Healthcare Support Worker",
+   "employer": "Hull University Teaching Hospitals NHS Trust",
+   "location": "Hull, HU3 2JZ",
+   "pay": "£25,760 - £27,476 per annum",
+   "hours": "Part-time Permanent",
+   "category": "Healthcare Assistant",
+   "closes": "2026-12-30",
+   "posted": "2026-12-17",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b23b889dc466efcc70ec57d",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-30T10:49:23Z",
+   "why": "Hull University Teaching Hospitals NHS Trust are recruiting Nursing Assistants to our Diabetes and Endocrinology Department within our organization."
+  },
   {
    "id": "city-health-care-partnership-c-dental-receptionist-withernsea-hu19-e9810-26-00051",
    "title": "Dental Receptionist",
