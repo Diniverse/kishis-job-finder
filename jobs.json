@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:52:19Z",
+ "updatedAt": "2026-12-30T00:42:48Z",
  "jobs": [
   {
    "id": "city-health-care-partnership-c-dental-receptionist-withernsea-hu19-e9810-26-00051",
@@ -338,22 +338,6 @@
    "why": "This is a great opportunity to develop your healthcare skills while making a real difference to patients needing urgent care."
   },
   {
-   "id": "city-health-care-partnership-c-administration-assistant-hull-6b2a5144",
-   "title": "Administration Assistant",
-   "employer": "City Health Care Partnership CIC",
-   "location": "Hull, HU4 6BH",
-   "pay": "£25,272 pa/pr",
-   "hours": "Part-time Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-29",
-   "posted": "2026-12-22",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b2a5144744afa7d0d7d8a47",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-22T15:01:38Z",
-   "why": "This is a great opportunity to use your administration and customer service skills while making a difference to carers and their families."
-  },
-  {
    "id": "nhs-employer-advertised-via-nh-healthcare-assistant-market-weighton-6af5e5c3",
    "title": "Healthcare Assistant",
    "employer": "NHS employer (advertised via NHS Jobs)",
@@ -368,22 +352,6 @@
    "fit": "strong",
    "addedAt": "2026-12-22T03:56:36Z",
    "why": "Priory Hospital Market Weighton £27,976 per annum Full time - 40 hours per week Priory Hospital Market Weighton has an opportunity for a Healthcare Assistant to join our team."
-  },
-  {
-   "id": "nhs-employer-advertised-via-nh-senior-administration-assistant-hull-6b1bdc86",
-   "title": "Senior Administration Assistant",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Hull, HU6 8QG",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Full-time Contract",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-29",
-   "posted": "2026-12-11",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b1bdc86e312fcc9e0c37533",
-   "source": "GOV.UK Find a Job",
-   "fit": "good",
-   "addedAt": "2026-12-21T10:41:16Z",
-   "why": "Senior Administration Assistant with NHS employer (advertised via NHS Jobs) in Hull, HU6 8QG; see the advert for duties and requirements."
   },
   {
    "id": "humber-teaching-nhs-foundation-health-care-support-worker-millview-cour-hull-04689ced",
@@ -850,38 +818,6 @@
    "why": "We are currently seeking two experienced Prescription Administrators to join our busy and friendly team, delivering a high-quality service to our patients."
   },
   {
-   "id": "city-health-care-partnership-c-senior-health-care-assistant-hull-hu6-8at-e9810-26-00034",
-   "title": "Senior Health Care Assistant",
-   "employer": "City Health Care Partnership CIC",
-   "location": "Hull HU6 8AT",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Part time, Permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-29",
-   "posted": "2026-12-15",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/E9810-26-00034",
-   "source": "NHS Jobs",
-   "fit": "strong",
-   "addedAt": "2026-12-15T16:50:25Z",
-   "why": "You'll support patients through their rehabilitation journey, helping them regain independence, confidence and improve their quality of life."
-  },
-  {
-   "id": "hull-university-teaching-hospi-group-e-rostering-project-and-admin-supp-hull-hu16-5jq-c9356-26-00071",
-   "title": "Group e-Rostering Project and Admin Support Officer",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "HULL HU16 5JQ",
-   "pay": "£25,760 to £27,476 a year",
-   "hours": "Part time, Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-29",
-   "posted": "2026-12-15",
-   "url": "https://www.jobs.nhs.uk/candidate/jobadvert/C9356-26-00071",
-   "source": "NHS Jobs",
-   "fit": "good",
-   "addedAt": "2026-12-15T16:50:25Z",
-   "why": "An exciting opportunity has arisen to join the busy Hull University Teaching Hospitals NHS Trust (part of the Humber Health Partnership) e-Roster Team as an e-Rostering Support Officer."
-  },
-  {
    "id": "liberty-academy-advanced-teaching-assistant-hull-fdff5b53a7a4",
    "title": "Advanced Teaching Assistant",
    "employer": "Liberty Academy",
@@ -912,22 +848,6 @@
    "fit": "good",
    "addedAt": "2026-12-15T16:50:25Z",
    "why": "Senior Administrator Location: Primarily based at Sproatley Endowed Church of England Academy, with travel and work required across the cluster schools: Riston Church of England Primary Academy and Sigglesthorne Church of England Primary Academy."
-  },
-  {
-   "id": "hull-university-teaching-hospi-senior-healthcare-support-worker-hull-6b213ec7",
-   "title": "Senior Healthcare Support Worker",
-   "employer": "Hull University Teaching Hospitals NHS Trust",
-   "location": "Hull, HU3 2JZ",
-   "pay": "£25,760 - £27,476 PA PR",
-   "hours": "Part-time Permanent",
-   "category": "Healthcare Assistant",
-   "closes": "2026-12-29",
-   "posted": "2026-12-15",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b213ec7e312fcc9e04d0596",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-15T16:50:25Z",
-   "why": "The Trauma Orthopaedic service is looking to recruit highly motivated and enthusiastic Nursing Assistant's on Ward 120 at Hull Royal Infirmary."
   },
   {
    "id": "st-james-church-of-england-aca-school-administrator-hull-academy-hull",
@@ -1120,22 +1040,6 @@
    "fit": "strong",
    "addedAt": "2026-12-08T19:33:50Z",
    "why": "An exciting opportunity has arisen for a committed Support Worker to a residential children’s care home in the Kingston upon Hull area."
-  },
-  {
-   "id": "creative-support-relief-extra-care-support-worker-kingston-upon-h-6b16eda3",
-   "title": "Relief Extra Care Support Worker",
-   "employer": "Creative Support",
-   "location": "Kingston upon Hull",
-   "pay": "from £13.45 an hour",
-   "hours": "Part-time Permanent",
-   "category": "Care & Support",
-   "closes": "2026-12-29",
-   "posted": "2026-12-07",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b16eda3bd563bc116f791ce",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-08T19:33:50Z",
-   "why": "Creative Support is offering exciting and rewarding opportunities in our Extra Care service in Hull. You will provide personalised care and support to older adults with additional needs, promoting active and independent lifestyles."
   },
   {
    "id": "cs-uk-recruitment-ltd-senior-support-worker-hu9-5he-6b17ee82",
@@ -1552,22 +1456,6 @@
    "fit": "strong",
    "addedAt": "2026-11-15T13:53:45Z",
    "why": "Flexible relief role providing customer-focused care and support to residents of supported housing services in Hull, covering shifts as needed."
-  },
-  {
-   "id": "tradewind-eyfs-teaching-assistant-hull-57509164",
-   "title": "EYFS Teaching Assistant",
-   "employer": "Tradewind Recruitment (education agency)",
-   "location": "Hull and East Riding schools",
-   "pay": "£95 - £110 per day",
-   "hours": "Full time, temporary",
-   "category": "Schools & SEN",
-   "closes": "",
-   "posted": "2026-10-30",
-   "url": "https://www.reed.co.uk/jobs/eyfs-teaching-assistant/57509164",
-   "source": "Reed",
-   "fit": "good",
-   "addedAt": "2026-11-15T13:53:45Z",
-   "why": "Agency early-years teaching assistant work in primary schools across Hull and the East Riding; Level 3 or degree-qualified applicants sought."
   },
   {
    "id": "humber-healthcare-support-worker-humber-centre-pine-view-north-ella-739e5e0a",
