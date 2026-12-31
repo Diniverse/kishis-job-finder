@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-31T00:29:02Z",
+ "updatedAt": "2026-12-31T11:02:08Z",
  "jobs": [
+  {
+   "id": "nhs-employer-advertised-via-nh-health-care-support-worker-newbridges-hull-6b33c41d",
+   "title": "Health Care Support Worker - Newbridges",
+   "employer": "NHS employer (advertised via NHS Jobs)",
+   "location": "Hull, HU9 2BH",
+   "pay": "£25,760 to £27,476 a year",
+   "hours": "Full time Permanent",
+   "category": "Healthcare Assistant",
+   "closes": "2027-01-04",
+   "posted": "2026-12-29",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b33c41dbc2bc571aa9f9060",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-31T11:02:08Z",
+   "why": "Health Care Support Worker - Newbridges with NHS employer (advertised via NHS Jobs) in Hull, HU9 2BH; see the advert for duties and requirements."
+  },
   {
    "id": "humber-teaching-nhs-foundation-healthcare-assistant-westlands-hull-hu3-5qe-c9338-26-00093",
    "title": "Healthcare Assistant - Westlands",
