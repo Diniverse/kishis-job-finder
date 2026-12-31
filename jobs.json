@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-31T11:02:08Z",
+ "updatedAt": "2026-12-31T18:49:30Z",
  "jobs": [
+  {
+   "id": "creative-support-relief-extra-care-support-worker-kingston-upon-h-6b3675fe",
+   "title": "Relief Extra Care Support Worker",
+   "employer": "Creative Support",
+   "location": "Kingston upon Hull",
+   "pay": "from £13.45 an hour",
+   "hours": "Part time Permanent",
+   "category": "Care & Support",
+   "closes": "2027-01-14",
+   "posted": "2026-12-31",
+   "url": "https://www.jobs.service.gov.uk/jobs/6b3675fe23dc5c0ff4c1113c",
+   "source": "GOV.UK Find a Job",
+   "fit": "strong",
+   "addedAt": "2026-12-31T18:49:30Z",
+   "why": "Relief Extra Care Support Worker with Creative Support in Kingston upon Hull; see the advert for duties and requirements."
+  },
   {
    "id": "nhs-employer-advertised-via-nh-health-care-support-worker-newbridges-hull-6b33c41d",
    "title": "Health Care Support Worker - Newbridges",
