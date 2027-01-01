@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:49:30Z",
+ "updatedAt": "2027-01-01T00:42:16Z",
  "jobs": [
   {
    "id": "creative-support-relief-extra-care-support-worker-kingston-upon-h-6b3675fe",
@@ -578,22 +578,6 @@
    "why": "Number of Vacancies: 6 Time Type: Part time Worker Type: Regular Proposed Interview Date: Friday, January 22, 2027 Hours of Work: 20 Hiring Manager:"
   },
   {
-   "id": "nhs-employer-advertised-via-nh-imaging-administrator-cottingham-6b23be7c",
-   "title": "Imaging Administrator",
-   "employer": "NHS employer (advertised via NHS Jobs)",
-   "location": "Cottingham, HU16 5JQ",
-   "pay": "from £25,272 a year",
-   "hours": "Full-time Permanent",
-   "category": "Admin & Clerical",
-   "closes": "2026-12-31",
-   "posted": "2026-12-17",
-   "url": "https://www.jobs.service.gov.uk/jobs/6b23be7c39c15730a300b948",
-   "source": "GOV.UK Find a Job",
-   "fit": "strong",
-   "addedAt": "2026-12-17T17:13:58Z",
-   "why": "Therefore early applications are encouraged. For further details with regard to this vacancy opportunity, please see the attached Job Description and Person Specification."
-  },
-  {
    "id": "neasden-primary-school-eyfs-achievement-support-assistant-hull-43f07f36e012",
    "title": "EYFS Achievement Support Assistant",
    "employer": "Neasden Primary School",
@@ -688,22 +672,6 @@
    "fit": "strong",
    "addedAt": "2026-12-17T09:59:21Z",
    "why": "Fancy a fresh start in 2027? Apply now to start in the new year!"
-  },
-  {
-   "id": "aspire-academy-higher-level-teaching-assistant-kingston-upon-h-1d21cff91d42",
-   "title": "Higher Level Teaching Assistant",
-   "employer": "Aspire Academy",
-   "location": "Kingston-upon-Hull, HU9 5DE",
-   "pay": "£23,728.55 - £25,710.14 Annually (Actual)",
-   "hours": "Full time Permanent",
-   "category": "Schools & SEN",
-   "closes": "2026-12-31",
-   "posted": "2026-12-16",
-   "url": "https://teaching-vacancies.service.gov.uk/jobs/higher-level-teaching-assistant-6227f5a1-d671-4826-bfa4-1d21cff91d42",
-   "source": "Teaching Vacancies",
-   "fit": "stretch",
-   "addedAt": "2026-12-16T20:19:09Z",
-   "why": "We are looking for someone who: Is passionate about helping every child succeed and flourish Brings creativity, patience and positivity to the classroom Values strong relationships with pupils, families and colleagues Is a team player who contributes to the…"
   },
   {
    "id": "bricknell-primary-school-teaching-assistant-level-2-send-hull-imary-school",
@@ -1490,22 +1458,6 @@
    "why": "Flexible relief role providing customer-focused care and support to residents of supported housing services in Hull, covering shifts as needed."
   },
   {
-   "id": "humber-healthcare-support-worker-humber-centre-pine-view-north-ella-739e5e0a",
-   "title": "Healthcare Support Worker - Humber Centre and Pine View",
-   "employer": "Humber Teaching NHS Foundation Trust",
-   "location": "Humber Centre / Pine View, North Ella (Willerby area), East Riding of Yorkshire",
-   "pay": "",
-   "hours": "Full time, permanent",
-   "category": "Healthcare Assistant",
-   "closes": "",
-   "posted": "2026-11-01",
-   "url": "https://jobs24.co.uk/job/healthcare-support-worker-humber-centre-pine-view-124145826",
-   "source": "jobs24",
-   "fit": "strong",
-   "addedAt": "2026-11-15T06:52:00Z",
-   "why": "Permanent full-time NHS healthcare support worker post in a multidisciplinary team providing safe, therapeutic, needs-based care for young people with mental health difficulties, with training and clinical supervision provided."
-  },
-  {
    "id": "principal-resourcing-achievement-support-assistant-hull-183784",
    "title": "Achievement Support Assistant - Hull",
    "employer": "Principal Resourcing (education agency)",
@@ -1536,38 +1488,6 @@
    "fit": "strong",
    "addedAt": "2026-11-14T17:27:00Z",
    "why": "Senior carer role in a Hull residential care home on 07:45–20:00 shifts; previous care experience required."
-  },
-  {
-   "id": "eryc-dp-support-worker-bridlington-eryc009697",
-   "title": "Support Worker (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£14/hr employed (£17 self-employed)",
-   "hours": "19 hrs/week Mon, Wed + alternate weekends",
-   "category": "Care & Support",
-   "closes": "2026-12-31",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009697",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Personal care, meals, shopping, housework and community activities; female only (GOR), must transport self, care experience desirable, enhanced DBS paid."
-  },
-  {
-   "id": "eryc-dp-support-workers-carers-bridlington-eryc009875",
-   "title": "Support Workers / Carers (PA)",
-   "employer": "Private employer via East Riding Council Direct Payments",
-   "location": "Bridlington",
-   "pay": "£14.50/hr employed (£18 self-employed)",
-   "hours": "c.57.5 hrs/week Mon-Sun, live-in option",
-   "category": "Care & Support",
-   "closes": "2026-12-31",
-   "posted": "",
-   "url": "https://www.eastridingcouncil.jobs/job-search/?entry=eryc009875",
-   "source": "eastridingcouncil.jobs",
-   "fit": "good",
-   "addedAt": "2026-11-14T16:50:13Z",
-   "why": "Support Workers / Carers (PA) with Private employer via East Riding Council Direct Payments in Bridlington."
   },
   {
    "id": "barchester-bank-care-assistant-beverley-1571925831",
